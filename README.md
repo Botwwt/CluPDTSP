@@ -1,147 +1,71 @@
-# CluAttention (PDTSP)
+# CAADRL for Pickup and Delivery
 
-`experiment.py` is the central entry point. The four wrapper scripts fix the ablation setting:
+**Cluster-Aware Attention-Based Deep Reinforcement Learning for Pickup and Delivery Problems**
 
-- `run_full.py`: full model
-- `run_no_enc_cluster.py`: encoder cluster attention disabled
-- `run_no_dec_cluster.py`: decoder cluster attention disabled
-- `run_pomo.py`: POMO baseline (cluster attention disabled in both encoder and decoder)
+Wentao Wang, Lifeng Han, and Guangyu Zou · [arXiv preprint](https://arxiv.org/abs/2603.10053)
 
-These wrappers only toggle the cluster-attention modules. The rest of the model structure, training setup, and evaluation options stay the same.
+CAADRL constructs a single depot-closed tour that visits each pickup before its paired delivery. This repository includes the revised model, which combines a role-aware encoder with shared request insertion. The sampler can replace an existing candidate with a route joining the two role paths on spatially separated instances.
 
-## Requirements
+## Quick start
 
-- Python 3.9+
-- PyTorch 1.12+ (install the CUDA build that matches your driver if needed)
-
-Install the Python dependencies:
+The evaluation entry point uses the frozen checkpoints in [`weights/`](weights/) and generates the same seeded synthetic instances as the revision. Run the following from a Bash shell.
 
 ```bash
-pip install -r requirements.txt
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/Botwwt/CluPDTSP.git
+cd CluPDTSP
+python -m pip install -r requirements-final.txt
+python -m caadrl --group clustered-010 --cases 4 --device cpu
 ```
 
-Example PyTorch installation for CUDA 11.8:
+Use Python 3.11 or newer. For GPU evaluation, install a CUDA build of PyTorch. The role construction kernels for larger clustered instances use Triton on Linux.
 
 ```bash
-pip install torch --index-url https://download.pytorch.org/whl/cu118
+python -m caadrl --group clustered-010 --cases 2 --batch 2 --device cuda --sample --output routes.jsonl
 ```
 
-## Data Format
+Each route record carries the case ID, coordinate hash, budget, node order and double-precision Euclidean length. The entry point checks depot closure, coverage and pickup precedence before writing results. `--sample` evaluates both sample budgets from one pool, retaining the Greedy incumbent.
 
-Evaluation data is stored as `.pkl` files. Two formats are supported:
+## Revised results
 
-- List format: `[(depot_xy, node_xy), ...]`
-- Dict format: `{'data': [(depot_xy, node_xy), ...], 'scale_factor': float}`
+Mean tour lengths over 10,000 test instances per group. Sizes count customers, excluding the depot. S1,280 and S12,800 denote complete sampled candidates in addition to Greedy.
 
-Where:
+| Distribution | Customers | Greedy | S1,280 | S12,800 |
+| --- | ---: | ---: | ---: | ---: |
+| Clustered | 10 | 2.409 | 2.395 | 2.395 |
+| Clustered | 20 | 2.939 | 2.880 | 2.880 |
+| Clustered | 40 | 3.777 | 3.628 | 3.628 |
+| Clustered | 80 | 5.058 | 4.752 | 4.749 |
+| Uniform | 10 | 3.425 | 3.342 | 3.342 |
+| Uniform | 20 | 4.880 | 4.579 | 4.577 |
+| Uniform | 40 | 6.932 | 6.246 | 6.224 |
+| Uniform | 80 | 9.752 | 8.708 | 8.607 |
 
-- `depot_xy` is the depot coordinate `(x, y)`
-- `node_xy` is the list of customer node coordinates
+The [result CSV](results/revised-manuscript.csv) also includes synthetic size transfer and the distance-only Li & Lim evaluation. The [runtime CSV](results/revised-runtime.csv) includes batch size, latency, throughput and peak GPU memory.
 
-For `.pkl` instances, the code assumes the first half of `node_xy` are pickup nodes and the second half are their paired delivery nodes.
+## Training and reproducibility
 
-Evaluation expects each `.pkl` file to contain a single instance by default.
+See [Reproducibility](docs/reproducibility.md) for the input format, case seeds, fitting commands, archived route checks and runtime protocol.
 
-### Generate a Test Set
+| Path | Contents |
+| --- | --- |
+| [`caadrl/`](caadrl/) | Revised encoder, pair head, candidate construction and evaluation |
+| [`weights/`](weights/) | Frozen checkpoint, role readout and fixed sampling policy |
+| [`results/revised-manuscript.csv`](results/revised-manuscript.csv) | Verified tour lengths for the revised manuscript |
 
-Example: 100-node instances, 100 files, clustered distribution.
+The original gated-decoder preprint implementation and experimental artifacts are recorded at [the preprint snapshot](https://github.com/Botwwt/CluPDTSP/tree/6bc775a421d3bc8bda9847b9edf38a9bc13b57de).
 
-```bash
-python generate_pdp_dataset.py --name test --problem pdp --data_distribution clustered --cluster_std 0.1 --graph_sizes 100 --dataset_size 1 --num_files 100 --seed 10000 --data_dir data
-```
-
-Example output path:
-
-`data/pdp/pdp100_test_clustered_std0.1_seed10000.pkl`
-
-## Training
-
-Full model:
-
-```bash
-python run_full.py --task train --problem_size 100 --distribution clustered --train_batch_size 128
-```
-
-Encoder cluster attention disabled:
-
-```bash
-python run_no_enc_cluster.py --task train --problem_size 100 --distribution clustered --train_batch_size 128
-```
-
-Decoder cluster attention disabled:
-
-```bash
-python run_no_dec_cluster.py --task train --problem_size 100 --distribution clustered --train_batch_size 128
-```
-
-POMO baseline:
-
-```bash
-python run_pomo.py --task train --problem_size 100 --distribution clustered --train_batch_size 128
-```
-
-Disable the learned gate:
-
-```bash
-python run_full.py --task train --problem_size 100 --distribution clustered --disable_gate
-```
-
-## Evaluation
-
-Greedy decoding:
-
-```bash
-python run_full.py --task test "data/pdp/pdp100_test_clustered_std0.1_seed*.pkl" --model_path /path/to/result_dir --epoch 800 --decode_strategy greedy
-```
-
-Sampling with width 1280:
-
-```bash
-python run_full.py --task test "data/pdp/pdp100_test_clustered_std0.1_seed*.pkl" --model_path /path/to/result_dir --epoch 800 --decode_strategy sampling --width 1280
-```
-
-Sampling with width 12800:
-
-```bash
-python run_full.py --task test "data/pdp/pdp100_test_clustered_std0.1_seed*.pkl" --model_path /path/to/result_dir --epoch 800 --decode_strategy sampling --width 12800
-```
-
-To evaluate another ablation, replace `run_full.py` with one of:
-
-- `run_no_enc_cluster.py`
-- `run_no_dec_cluster.py`
-- `run_pomo.py`
-
-## Project Structure
-
-- `experiment.py`: shared training and evaluation entry point
-- `run_full.py`: full-model wrapper
-- `run_no_enc_cluster.py`: wrapper without encoder cluster attention
-- `run_no_dec_cluster.py`: wrapper without decoder cluster attention
-- `run_pomo.py`: POMO baseline wrapper
-- `CVRPModel_training.py`: model definition
-- `CVRPEnv.py`: environment and state transitions
-- `CVRPTrainer.py`: training loop
-- `CVRPTester.py`: checkpoint loading and evaluation
-- `generate_pdp_dataset.py`: test-set generator
-- `utils.py`: logging and utility helpers
-- `data/`: dataset directory (not version-controlled)
-
-## References
-
-**Cluster-Aware Attention-Based Deep Reinforcement Learning for Pickup and Delivery Problems** Wentao Wang, Lifeng Han, and Guangyu Zou. *arXiv preprint arXiv:2603.10053*, 2026.
-[[Paper]](https://arxiv.org/abs/2603.10053)
-
-<details>
-<summary>BibTeX (Click to expand)</summary>
+## Citation
 
 ```bibtex
 @misc{wang2026clusteraware,
-      title={Cluster-Aware Attention-Based Deep Reinforcement Learning for Pickup and Delivery Problems},
-      author={Wentao Wang and Lifeng Han and Guangyu Zou},
-      year={2026},
-      eprint={2603.10053},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={[https://arxiv.org/abs/2603.10053](https://arxiv.org/abs/2603.10053)},
+  title         = {Cluster-Aware Attention-Based Deep Reinforcement Learning for Pickup and Delivery Problems},
+  author        = {Wang, Wentao and Han, Lifeng and Zou, Guangyu},
+  year          = {2026},
+  eprint        = {2603.10053},
+  archivePrefix = {arXiv}
 }
+```
+
+## License
+
+See [LICENSE](LICENSE). Third-party code retains the license shipped with its source.

@@ -32,3 +32,10 @@ checkpoints/**/src/
 # Smoke and legacy rerun leftovers are kept on AutoDL but not committed.
 checkpoints/heter_smoke/
 results/raw/heter_legacy/
+
+# Local evaluation outputs and training logs.
+.venv/
+rebuilt/
+routes.jsonl
+logs/**
+!logs/.gitkeep

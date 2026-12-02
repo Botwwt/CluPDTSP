@@ -1,127 +1,59 @@
-# Reproducibility Notes
+# Reproducing the revised CAADRL results
 
-## Environment
+## Environment and artifacts
 
-The AutoDL server audit on 2026-06-22 reported:
+The formal neural evaluation uses PyTorch 2.3.0 with CUDA 12.1. The manuscript profiles use an NVIDIA A800. Install a compatible CUDA PyTorch build and Triton for the role construction kernels. The CPU quick start uses the same frozen model and validates feasible Greedy tours.
 
-- GPU: NVIDIA GeForce RTX 4080 SUPER, 32760 MiB.
-- Driver: 580.105.08.
-- CPU: Intel Xeon Platinum 8470Q, 208 logical CPUs.
-- RAM: 754 GiB total.
-- Conda base Python: 3.10.8.
-- PyTorch: 2.1.2+cu118.
+The two checkpoint hashes in [`weights/policy.json`](../weights/policy.json) identify the shared encoder and insertion head and the role edge readout. The file also records the sampling temperatures, role-separation threshold and evaluation seed. The evaluation entry point verifies checkpoint hashes before inference.
 
-Activate conda before running scripts on AutoDL:
+## Cases and decoding
 
-```bash
-source /root/miniconda3/etc/profile.d/conda.sh
-conda activate base
-```
+- Nodes use the order `[depot, pickups, matching deliveries]`. PDP80 has 80 customers and 40 pickup–delivery pairs.
+- `clustered` draws pickup and delivery coordinates near 0.25 and 0.75, respectively, with standard deviation 0.1 and rejection outside the unit square. `uniform` draws all coordinates uniformly. The depot is uniform for both generators.
+- Synthetic test and validation base seeds are 581733 and 481733. The full test cohort is generated before taking any prefix, so case IDs and coordinate hashes are stable across subset sizes.
+- The four main sizes have 10,000 cases per distribution. The 100-, 200-, 300- and 500-customer transfer groups have 256 cases each. The distance-only Li & Lim groups contain 56 and 60 instances.
+- The Li & Lim evaluation scales both coordinate axes by the same factor for model input and scores tours in the original coordinates. It evaluates the single-vehicle precedence-constrained problem.
+- Greedy and both sampled settings share the same encoder and insertion head. S1,280 and S12,800 select from nested candidate pools. The role constructor uses a slot in the existing budget.
 
-Install repository requirements if needed:
+Evaluate a synthetic group using the shipped weights.
 
 ```bash
-python -m pip install -r requirements.txt
+python -m caadrl --group uniform-020 --cases 16 --device cpu
+python -m caadrl --group clustered-080 --cases 16 --batch 16 --device cuda --sample
 ```
 
-Remote access credentials must stay outside the repository. Do not place passwords, tokens, or private keys in shell scripts, environment files, manifests, logs, or committed documentation. The AutoDL artifacts recorded here were produced without writing the supplied access credential into the worktree.
+The CLI reports the resources for the invocation it just ran. Table 4 uses separate timed invocations on matched cases, with batch sizes 1 and 16 in the underlying report. The measures include latency, throughput and peak allocated and reserved GPU memory.
 
-Before committing model checkpoints, unified test sets, raw CSVs, or training
-logs, initialize the repository's configured large-file storage and verify it:
+## Fit the request-insertion head
+
+The revision pretrains the encoder on uniform PDP80 for 800 epochs. The fitted insertion head uses a frozen encoder and supervised teacher actions spanning the eight training-size groups. The experiment archive supplies the encoder parent, initialization weights and labels.
 
 ```bash
-git lfs install
-git lfs track
+python -m caadrl.fit_unified \
+  --parent /path/to/evidence/unified/parents/encoder-parent.pt \
+  --initialize /path/to/evidence/unified/parents/head-start.pt \
+  --data /path/to/evidence/unified/data \
+  --output new-fit --steps 12800 --batch 192
 ```
 
-`.gitattributes` routes checkpoints, test-set pickles, instance-level raw CSVs,
-and logs through Git LFS. Summary tables, figures, code, and documentation are
-kept as ordinary Git files.
+Use `python -m caadrl.fit_role_support --help` for the edge readout. The frozen files under `weights/` identify the specific policy used by the verified revision.
 
-## Shared Test Sets
+## Replay the manuscript tables
 
-Generate the shared 10,000-instance test sets:
+Extract `PDTSP-reproduction.zip` from the revision artifact bundle, then run the following from the extracted directory. Its manifest identifies the exact code, checkpoints, routes and reports used by the paper.
 
 ```bash
-python scripts/build_unified_test_sets.py \
-  --sizes 10 20 40 80 \
-  --distributions clustered uniform \
-  --num-instances 10000 \
-  --seed 10000 \
-  --cluster-std 0.1
+python -m pip install numpy
+python scripts/replay_role.py --root . --work rebuilt
 ```
 
-The generator uses `seed + instance_id` for each instance to preserve the
-single-instance order documented in the original repository README.
+`--work` names a fresh output directory. Add `--compile` when Tectonic is available to regenerate the manuscript, supplement and response. The replay validates checksums, joins cases by identifier and coordinate hash, checks route feasibility against original coordinates and rebuilds the printed tables. It uses the recorded routes for NCS, N2S, Heter-AM, POMO-PDP, OR-Tools and LKH-3.
 
-## Heter Evaluation
+| Evidence in the archive | Contents |
+| --- | --- |
+| `role_revision/verified/published-summary.json` | Verified revised main, transfer and public-instance means |
+| `runtime/verified-cost.csv` | Timed batches, throughput and peak memory |
+| `runtime/baseline-protocol.json` | Baseline configurations and matching checks |
+| `bench_code/` and `unified/` | Run sources, fixed model, data and evaluation receipts |
 
-`Heter` uses one checkpoint per required graph size, each trained once only.
-When compatible PDP10/PDP20/PDP40/PDP80 checkpoints already exist, the main grid
-reuses them and does not train or test again. Each raw record retains its exact
-checkpoint path. The PDP80 checkpoint is used for the variable-size Li--Lim
-relaxed benchmark because it is the largest completed Heter training size.
-
-```bash
-bash scripts/run_heter_main_grid.sh
-bash scripts/validate_heter_main_grid.sh
-bash scripts/run_heter_profile_grid.sh
-```
-
-Example greedy evaluation:
-
-```bash
-DATASET=data/pdp/unified/pdp40_test_clustered_std0.1_seed10000_n10000.pkl \
-MODEL=checkpoints/heter/pdp_40/example/epoch-799.pt \
-SIZE=40 \
-DISTRIBUTION=clustered \
-DECODE=greedy \
-WIDTH=0 \
-bash scripts/run_heter_eval.sh
-```
-
-Example summary:
-
-```bash
-python scripts/summarize_raw_results.py \
-  "results/raw/heter/*.csv" \
-  --csv-output results/summary/heter_main_results.csv \
-  --tex-output results/summary/heter_main_results.tex
-```
-
-## CAADRL Ablation Grid
-
-The six-variant ablation grid is complete for clustered PDP20/PDP40/PDP80 with Greedy and Sampling-1280 decoding. The completed artifact set contains one `checkpoint-800.pt` for each variant/size pair, 36 validated raw CSV files under `results/raw/ablation/`, summary tables under `results/summary/`, and `figures/ablation_barplot.{png,pdf}`.
-
-To reproduce or resume the grid on AutoDL after checking existing artifacts:
-
-```bash
-bash scripts/run_ablation_grid.sh
-```
-
-The Linux/AutoDL entry point reuses existing raw CSVs, resumes from the latest `checkpoint-*.pt` below each variant/size folder, logs each command under `logs/ablation/`, and retries training with smaller batch sizes if a CUDA OOM interrupts a run.
-
-On Windows/PowerShell, use the equivalent entry point only for smoke or local reproduction, not for the submitted AutoDL artifact set:
-
-```powershell
-.\scripts\run_ablation_grid.ps1
-```
-
-Expected outputs:
-
-```text
-checkpoints/ablation/
-results/raw/ablation/
-results/summary/ablation_results.csv
-results/summary/ablation_results.tex
-figures/ablation_barplot.png
-figures/ablation_barplot.pdf
-```
-
-Paired CAADRL--Heter statistics are reported only for raw files that are aligned and present: clustered PDP20/PDP40/PDP80 under Greedy and Sampling-1280. Uniform, Sampling-12800, and NCS comparisons remain reproducibility interfaces until the matching raw outputs are available.
-
-## Secret Hygiene
-
-Do not store SSH passwords, access tokens, or private keys in this repository.
-Before committing, run a secret scan for the provided AutoDL password and any
-other local credentials.
+The original preprint workflow is documented at [its repository snapshot](https://github.com/Botwwt/CluPDTSP/blob/6bc775a421d3bc8bda9847b9edf38a9bc13b57de/docs/reproducibility.md).

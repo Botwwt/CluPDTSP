@@ -1,0 +1,14 @@
+{
+  "weights_sha256": {
+    "unified.pt": "54175e82647d2bdc704ecd786fad362b45803c21de4e2b6272c4bbcb4edcee81",
+    "edge-support.pt": "35f5fb6391dfda4788bd85bbdb191799942dc1cec670ff69edd8d77523fc22e8"
+  },
+  "selected": {
+    "temperature": 0.003,
+    "priority_temperature": 0.8,
+    "learned_scale": 0.4,
+    "schedule": "mixture"
+  },
+  "role_threshold": 0.88,
+  "evaluation_seed": 516485
+}
