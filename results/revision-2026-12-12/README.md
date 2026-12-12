@@ -6,8 +6,6 @@ The authors report a mean tour length of **11.740** from a separate CAADRL-S12,8
 
 ## Audited evaluation
 
-The files below record the earlier evaluation, for which CAADRL-S12,800 has a mean tour length of 11.780210 on Uniform PDP120. The paired counts, timing measurements and checkpoint fingerprints refer to that audited evaluation.
-
 NCS and N2S use the 96-epoch checkpoints and report incumbents at 1,000, 2,000, and 3,000 search steps. Paired neural comparisons use each method's largest reported budget.
 
 - [Verified results](verified-results.json) records route-length means, method rankings, ablations, timing and memory profiles, and the batch-one comparison.
