@@ -1,0 +1,74 @@
+# Reproduce the current CAADRL evaluation
+
+The source is in [`experiments/eight_cluster/`](../experiments/eight_cluster/), and the [revision records](../results/revision-2026-12-12/) give the verified results and time allowances used in the paper. The [quickstart](../README.md#quickstart) exercises the same model, generator, and route checks on CPU.
+
+## Environment and baseline sources
+
+Run commands from the repository root. Use a CUDA build of PyTorch for the full runs. The A800 profiles use PyTorch 2.3.0 with CUDA 12.1. The classical measurements use OR-Tools 9.14.6206 and a Linux LKH-3 executable supplied by the user.
+
+```bash
+python -m pip install -r experiments/eight_cluster/requirements.txt
+python experiments/eight_cluster/fetch_baselines.py upstream
+python -m pip install ortools==9.14.6206
+```
+
+The fetch command checks out the pinned Heter-AM, POMO, NCS, and N2S revisions from [the adapters' source list](../experiments/eight_cluster/baselines.py) and applies the Heter-AM tuple-indexing compatibility fix used in the experiments. Heter-AM retains its PDP attention. POMO-PDP adds the depot and pickup precedence. NCS and N2S use their native PDTSP operators and the common instance pools.
+
+## Instance pools and training
+
+`benchmark.py` writes coordinates and a SHA-256 manifest for each pool. Generate the main groups `eight-020`, `eight-050`, `eight-080`, `eight-120`, and their `uniform-` counterparts. Each has 409,600 ordered training instances, 128 validation instances, and 10,000 test instances. Each spatial group in the Cluster generator contains both pickups and deliveries.
+
+The reported fits use seed 17. CAADRL, Heter-AM, and POMO-PDP use 200 epochs of 2,048 instances, equivalent to 800 optimizer updates of 512 instances. NCS and N2S use the first 196,608 instances over 96 epochs, with 250 training search steps.
+
+```bash
+code=experiments/eight_cluster
+group=eight-080
+python "$code/benchmark.py" "$group" "runs/data/$group"
+
+for method in CAADRL Heter POMO; do
+  python "$code/train.py" "$method" "$group" 17 full "runs/data/$group" "runs/train/$group/$method-full-17" --upstream upstream
+done
+python "$code/train.py" NCS "$group" 17 full "runs/data/$group" "runs/train-96/$group/NCS-full-17" --upstream upstream --search-epochs 96 --ncs-device-path
+python "$code/train.py" N2S "$group" 17 full "runs/data/$group" "runs/train-96/$group/N2S-full-17" --upstream upstream --search-epochs 96
+```
+
+Each completed fit has a `done.json` with the configuration and checkpoint fingerprint.
+
+## Inference and ablations
+
+Constructors report Greedy, S1,280, and S12,800. Each sampled budget retains the best tour from the smaller budget. NCS and N2S report incumbents after 100, 200, and 300 steps. Align shard starts to multiples of eight for the synthetic batch-eight evaluations.
+
+```bash
+python "$code/evaluate.py" evaluate "$group" CAADRL "runs/data/$group" "runs/train/$group/CAADRL-full-17" "runs/evaluate/$group/CAADRL-full-17/0.jsonl.gz" --upstream upstream --start 0 --stop 512
+python "$code/evaluate.py" evaluate "$group" NCS "runs/data/$group" "runs/train-96/$group/NCS-full-17" "runs/evaluate-96-budget300/$group/NCS-full-17/0.jsonl.gz" --upstream upstream --start 0 --stop 512 --budgets 100 200 300 --native-device-path
+```
+
+Repeat the ranges to cover each test pool. Write N2S results with the same search budgets and device path. For the component study, train `no-global`, `no-cluster`, `no-refresh`, and `static-mix` in each main group. Evaluate with `--budgets 0 1280 12800` under `runs/evaluate-ablation-s12800/<group>/<method>-<variant>-17/`. The Full row uses the main checkpoint.
+
+## Cross-size transfer and Li & Lim
+
+| Test sets | Generator groups | Frozen checkpoints |
+| --- | --- | --- |
+| Cluster | `transfer-8-200`, `transfer-8-300`, `transfer-8-500`, `transfer-8-800` | `eight-120` |
+| Uniform | `transfer-1-100`, `transfer-1-200`, `transfer-1-300`, `transfer-1-500` | `uniform-120` |
+| Li & Lim | `lilim-100` and `lilim-200` | `eight-120` |
+
+Generate 1,024 test instances per synthetic transfer group. For Li & Lim, give `benchmark.py` the public [SINTEF archive](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) with `--archive`. Each neural method uses its own checkpoint from the indicated training group. The evaluator uses a common coordinate scale for neural inference and scores tours in the original units. Write constructor results under `evaluate-pdp120` for Cluster transfer, `evaluate-uniform-pdp120` for Uniform transfer, and `evaluate` for the public cohorts. Native improvements use `evaluate-96-budget300` in all three panels.
+
+## Time matching and audit
+
+Use `evaluate.py profile` on the first 32 cases per main cohort to profile batch-one latency, batch-eight throughput, and GPU allocation. The main classical allowance is the per-case time of CAADRL-S12,800 in batches of eight on an A800. The transfer and Li & Lim allowances come from the RTX 4080 SUPER profiles. [The calibration file](../results/revision-2026-12-12/calibration.json) records the allowances and test-pool fingerprints.
+
+`matched_time.py` runs the classical solvers on Linux, including initialization in the runtime. It verifies the best tour available within the allowance and retains the first solver-native feasible return for cases requiring extra time.
+
+```bash
+calibration=results/revision-2026-12-12/calibration.json
+python "$code/matched_time.py" OR-Tools "$group" "runs/data/$group" "runs/classical-matched/$group/OR-Tools/0.jsonl.gz" "$calibration" --start 0 --stop 512 --workers 1
+python "$code/matched_time.py" LKH-3 "$group" "runs/data/$group" "runs/classical-matched/$group/LKH-3/0.jsonl.gz" "$calibration" --start 0 --stop 512 --workers 1 --binary /path/to/LKH
+```
+
+Store constructor profiles under `profile`, neural improvement profiles under `profile-96-budget300`, and classical profiles under `profile-classical`. Profiles use `--start 0 --stop 32`. For classical profiles pass `--profile` with one worker. The publication audit checks route validity, pairing, checkpoint and test hashes, timing, and coverage.
+
+```bash
+python "$code/audit_publication.py" runs "$calibration" runs/audit --native-epochs 96 --native-budgets 100 200 300 --sampling-ablation --profile-all-main
+```

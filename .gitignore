@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.DS_Store
+Thumbs.db
+
+/runs/
+/upstream/
+/logs/
+
+# Manuscript sources
+*.tex
+*.aux
+*.bbl
+*.blg
+*.synctex.gz

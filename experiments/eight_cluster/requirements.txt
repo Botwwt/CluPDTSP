@@ -1,0 +1,6 @@
+numpy>=1.24,<2
+scipy>=1.10,<2
+torch>=2.3,<3
+matplotlib>=3.7
+tqdm>=4.65
+tensorboard-logger==0.1.0
