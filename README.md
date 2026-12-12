@@ -43,7 +43,7 @@ CAADRL-S12,800 mean tour length on 10,000 common instances per cohort. Sizes cou
 | Cluster | 3.356 | 4.488 | 5.345 | 6.367 |
 | Uniform | 4.629 | 7.283 | 9.365 | 11.780 |
 
-The [verified release](results/revision-2026-12-12/) covers CAADRL, Heter-AM, POMO-PDP, NCS, N2S, OR-Tools, and LKH-3. It includes the two main distributions, cross-size transfer, the Li & Lim benchmark, ablations, runtime, memory, and paired comparisons. The [reproduction guide](docs/reproducibility.md) gives the training budgets, checkpoint selection, and timing protocol. The paper's [revision snapshot](https://github.com/Botwwt/CluPDTSP/tree/revision-2026-12-12) fixes the exact source and result record for this release.
+The [verified release](results/revision-2026-12-12/) covers CAADRL, Heter-AM, POMO-PDP, NCS, N2S, OR-Tools, and LKH-3. It includes the two main distributions, cross-size transfer, the Li & Lim benchmark, ablations, runtime, memory, and paired comparisons. The NCS and N2S results use 1,000, 2,000, and 3,000 search steps. The [reproduction guide](docs/reproducibility.md) gives the training budgets, checkpoint selection, and timing protocol. The paper's [revision snapshot](https://github.com/Botwwt/CluPDTSP/tree/revision-2026-12-12) fixes the exact source and result record for this release.
 
 ## Repository layout
 

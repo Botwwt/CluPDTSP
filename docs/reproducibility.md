@@ -36,11 +36,11 @@ Each completed fit has a `done.json` with the configuration and checkpoint finge
 
 ## Inference and ablations
 
-Constructors report Greedy, S1,280, and S12,800. Each sampled budget retains the best tour from the smaller budget. NCS and N2S report incumbents after 100, 200, and 300 steps. Align shard starts to multiples of eight for the synthetic batch-eight evaluations.
+Constructors report Greedy, S1,280, and S12,800. Each sampled budget retains the best tour from the smaller budget. NCS and N2S report incumbents after 1,000, 2,000, and 3,000 steps of one trajectory. Align shard starts to multiples of eight for the synthetic batch-eight evaluations.
 
 ```bash
 python "$code/evaluate.py" evaluate "$group" CAADRL "runs/data/$group" "runs/train/$group/CAADRL-full-17" "runs/evaluate/$group/CAADRL-full-17/0.jsonl.gz" --upstream upstream --start 0 --stop 512
-python "$code/evaluate.py" evaluate "$group" NCS "runs/data/$group" "runs/train-96/$group/NCS-full-17" "runs/evaluate-96-budget300/$group/NCS-full-17/0.jsonl.gz" --upstream upstream --start 0 --stop 512 --budgets 100 200 300 --native-device-path
+python "$code/evaluate.py" evaluate "$group" NCS "runs/data/$group" "runs/train-96/$group/NCS-full-17" "runs/evaluate-96/$group/NCS-full-17/0.jsonl.gz" --upstream upstream --start 0 --stop 512 --budgets 1000 2000 3000 --native-device-path
 ```
 
 Repeat the ranges to cover each test pool. Write N2S results with the same search budgets and device path. For the component study, train `no-global`, `no-cluster`, `no-refresh`, and `static-mix` in each main group. Evaluate with `--budgets 0 1280 12800` under `runs/evaluate-ablation-s12800/<group>/<method>-<variant>-17/`. The Full row uses the main checkpoint.
@@ -53,7 +53,7 @@ Repeat the ranges to cover each test pool. Write N2S results with the same searc
 | Uniform | `transfer-1-100`, `transfer-1-200`, `transfer-1-300`, `transfer-1-500` | `uniform-120` |
 | Li & Lim | `lilim-100` and `lilim-200` | `eight-120` |
 
-Generate 1,024 test instances per synthetic transfer group. For Li & Lim, give `benchmark.py` the public [SINTEF archive](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) with `--archive`. Each neural method uses its own checkpoint from the indicated training group. The evaluator uses a common coordinate scale for neural inference and scores tours in the original units. Write constructor results under `evaluate-pdp120` for Cluster transfer, `evaluate-uniform-pdp120` for Uniform transfer, and `evaluate` for the public cohorts. Native improvements use `evaluate-96-budget300` in all three panels.
+Generate 1,024 test instances per synthetic transfer group. For Li & Lim, give `benchmark.py` the public [SINTEF archive](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) with `--archive`. Each neural method uses its own checkpoint from the indicated training group. The evaluator uses a common coordinate scale for neural inference and scores tours in the original units. Write constructor results under `evaluate-pdp120` for Cluster transfer, `evaluate-uniform-pdp120` for Uniform transfer, and `evaluate` for the public cohorts. Native improvements use `evaluate-96` in all three panels. For Li & Lim, run the native evaluator without `--native-device-path`.
 
 ## Time matching and audit
 
@@ -67,8 +67,8 @@ python "$code/matched_time.py" OR-Tools "$group" "runs/data/$group" "runs/classi
 python "$code/matched_time.py" LKH-3 "$group" "runs/data/$group" "runs/classical-matched/$group/LKH-3/0.jsonl.gz" "$calibration" --start 0 --stop 512 --workers 1 --binary /path/to/LKH
 ```
 
-Store constructor profiles under `profile`, neural improvement profiles under `profile-96-budget300`, and classical profiles under `profile-classical`. Profiles use `--start 0 --stop 32`. For classical profiles pass `--profile` with one worker. The publication audit checks route validity, pairing, checkpoint and test hashes, timing, and coverage.
+Store constructor profiles under `profile`, neural improvement profiles under `profile-96`, and classical profiles under `profile-classical`. Profiles use `--start 0 --stop 32`. For NCS and N2S, pass `--budgets 1000 2000 3000` to the native profiling command. For classical profiles pass `--profile` with one worker. The publication audit checks route validity, pairing, checkpoint and test hashes, timing, and coverage.
 
 ```bash
-python "$code/audit_publication.py" runs "$calibration" runs/audit --native-epochs 96 --native-budgets 100 200 300 --sampling-ablation --profile-all-main
+python "$code/audit_publication.py" runs "$calibration" runs/audit --native-epochs 96 --native-budgets 1000 2000 3000 --sampling-ablation --profile-all-main
 ```

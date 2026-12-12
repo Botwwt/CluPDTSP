@@ -44,30 +44,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 3.3803023481952996,
+        "1000": {
+          "mean_length": 3.3432364535659516,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 3.3681162486850886,
+        "2000": {
+          "mean_length": 3.334871526027445,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 3.361025054502463,
+        "3000": {
+          "mean_length": 3.3306847788708094,
           "cases": 10000
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 3.479492744798906,
+        "1000": {
+          "mean_length": 3.357083799783096,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 3.426147359359728,
+        "2000": {
+          "mean_length": 3.342194457475404,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 3.402327876253191,
+        "3000": {
+          "mean_length": 3.336004996757044,
           "cases": 10000
         }
       },
@@ -142,30 +142,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 4.524548278752875,
+        "1000": {
+          "mean_length": 4.427535294925292,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 4.489752060306004,
+        "2000": {
+          "mean_length": 4.4047333545621825,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 4.472691712914347,
+        "3000": {
+          "mean_length": 4.391989236905056,
           "cases": 10000
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 4.989365528941226,
+        "1000": {
+          "mean_length": 4.548695653137321,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 4.779500053166639,
+        "2000": {
+          "mean_length": 4.493023721198412,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 4.698629730665931,
+        "3000": {
+          "mean_length": 4.466721834714467,
           "cases": 10000
         }
       },
@@ -240,30 +240,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 5.516680939019384,
+        "1000": {
+          "mean_length": 5.277004992262702,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 5.4275931600729255,
+        "2000": {
+          "mean_length": 5.229776920460464,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 5.382884716127734,
+        "3000": {
+          "mean_length": 5.205772123600388,
           "cases": 10000
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 6.465533182934571,
+        "1000": {
+          "mean_length": 5.522870890276484,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 5.974152116442987,
+        "2000": {
+          "mean_length": 5.424551044955539,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 5.812872712882873,
+        "3000": {
+          "mean_length": 5.380518286725217,
           "cases": 10000
         }
       },
@@ -338,30 +338,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 6.731170502199585,
+        "1000": {
+          "mean_length": 6.290282795767499,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 6.563122653392369,
+        "2000": {
+          "mean_length": 6.2113543150986485,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 6.480117154720717,
+        "3000": {
+          "mean_length": 6.171545078555222,
           "cases": 10000
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 10.284921438755468,
+        "1000": {
+          "mean_length": 6.94488123400411,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 8.093687805179533,
+        "2000": {
+          "mean_length": 6.750777386074107,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 7.619284534431452,
+        "3000": {
+          "mean_length": 6.663608973430525,
           "cases": 10000
         }
       },
@@ -436,30 +436,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 4.662759838718933,
+        "1000": {
+          "mean_length": 4.617174418057144,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 4.647848307829049,
+        "2000": {
+          "mean_length": 4.606558428835943,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 4.639474411844641,
+        "3000": {
+          "mean_length": 4.601007816620505,
           "cases": 10000
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 4.779139540751787,
+        "1000": {
+          "mean_length": 4.628053093597424,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 4.711558675304474,
+        "2000": {
+          "mean_length": 4.610193763617483,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 4.6819858440706,
+        "3000": {
+          "mean_length": 4.602540819885585,
           "cases": 10000
         }
       },
@@ -534,30 +534,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 7.3056766440033885,
+        "1000": {
+          "mean_length": 7.125664685555984,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 7.242797265769793,
+        "2000": {
+          "mean_length": 7.084431099913843,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 7.210288210852674,
+        "3000": {
+          "mean_length": 7.062352723201139,
           "cases": 10000
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 7.9544164529206,
+        "1000": {
+          "mean_length": 7.252060920929942,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 7.6167387369572825,
+        "2000": {
+          "mean_length": 7.164991702053283,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 7.490908294317454,
+        "3000": {
+          "mean_length": 7.124991088354828,
           "cases": 10000
         }
       },
@@ -632,30 +632,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 9.504906755045868,
+        "1000": {
+          "mean_length": 9.101974605551787,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 9.36337915739,
+        "2000": {
+          "mean_length": 9.010229191934771,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 9.28949872178051,
+        "3000": {
+          "mean_length": 8.963696055547082,
           "cases": 10000
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 10.71418217970411,
+        "1000": {
+          "mean_length": 9.245961636258194,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 9.925480427996684,
+        "2000": {
+          "mean_length": 9.092396508351138,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 9.67772700764841,
+        "3000": {
+          "mean_length": 9.02154127690954,
           "cases": 10000
         }
       },
@@ -730,30 +730,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 14.943901959643588,
+        "1000": {
+          "mean_length": 11.761342879744118,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 13.144432391018537,
+        "2000": {
+          "mean_length": 11.470346926797918,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 12.615861575304946,
+        "3000": {
+          "mean_length": 11.335696748695048,
           "cases": 10000
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 15.717771160081206,
+        "1000": {
+          "mean_length": 11.775863432374202,
           "cases": 10000
         },
-        "200": {
-          "mean_length": 13.367558855491353,
+        "2000": {
+          "mean_length": 11.464477937807608,
           "cases": 10000
         },
-        "300": {
-          "mean_length": 12.732409294125683,
+        "3000": {
+          "mean_length": 11.325647720222356,
           "cases": 10000
         }
       },
@@ -830,30 +830,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 9.117212630714128,
+        "1000": {
+          "mean_length": 8.238797524088682,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 8.789030406866846,
+        "2000": {
+          "mean_length": 8.093836675196457,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 8.620812914529338,
+        "3000": {
+          "mean_length": 8.021316236191828,
           "cases": 1024
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 24.585846540667802,
+        "1000": {
+          "mean_length": 9.424905762386139,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 13.627983146558982,
+        "2000": {
+          "mean_length": 9.04680613394413,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 11.407777008566502,
+        "3000": {
+          "mean_length": 8.893031970775688,
           "cases": 1024
         }
       },
@@ -928,30 +928,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 12.544199953465677,
+        "1000": {
+          "mean_length": 11.114022147068255,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 12.051683015907036,
+        "2000": {
+          "mean_length": 10.834749772305411,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 11.774478609689643,
+        "3000": {
+          "mean_length": 10.709215831354665,
           "cases": 1024
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 52.08594504016912,
+        "1000": {
+          "mean_length": 12.88936385733664,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 28.009221355670427,
+        "2000": {
+          "mean_length": 12.098403904391215,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 19.492417458025756,
+        "3000": {
+          "mean_length": 11.828715057014902,
           "cases": 1024
         }
       },
@@ -1026,30 +1026,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 19.752955752426253,
+        "1000": {
+          "mean_length": 17.62691509826452,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 19.17403035862489,
+        "2000": {
+          "mean_length": 17.097376412465245,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 18.790183148893796,
+        "3000": {
+          "mean_length": 16.822022205060247,
           "cases": 1024
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 118.0215360788276,
+        "1000": {
+          "mean_length": 21.480315690411512,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 73.1285125343928,
+        "2000": {
+          "mean_length": 18.57970749322824,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 51.053279937098466,
+        "3000": {
+          "mean_length": 17.844689622995496,
           "cases": 1024
         }
       },
@@ -1124,30 +1124,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 30.43434776933958,
+        "1000": {
+          "mean_length": 28.26918091588403,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 29.943493697151453,
+        "2000": {
+          "mean_length": 27.42424062635258,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 29.571279436132095,
+        "3000": {
+          "mean_length": 26.986068509017205,
           "cases": 1024
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 223.05353464558024,
+        "1000": {
+          "mean_length": 42.03988464002377,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 166.01090612530027,
+        "2000": {
+          "mean_length": 30.3444150911521,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 121.78736286522678,
+        "3000": {
+          "mean_length": 27.867233867884114,
           "cases": 1024
         }
       },
@@ -1222,30 +1222,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 12.994911132601267,
+        "1000": {
+          "mean_length": 10.639221494761541,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 11.739718516631276,
+        "2000": {
+          "mean_length": 10.384247362565041,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 11.337806069510691,
+        "3000": {
+          "mean_length": 10.265542683448071,
           "cases": 1024
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 13.386312928215453,
+        "1000": {
+          "mean_length": 10.633670753818004,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 11.93004186933074,
+        "2000": {
+          "mean_length": 10.36038546357522,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 11.45210718980156,
+        "3000": {
+          "mean_length": 10.238634190680658,
           "cases": 1024
         }
       },
@@ -1320,30 +1320,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 28.599648173385724,
+        "1000": {
+          "mean_length": 16.068297719787367,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 20.100521237216157,
+        "2000": {
+          "mean_length": 15.528431672348988,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 18.211826203481387,
+        "3000": {
+          "mean_length": 15.295411504166553,
           "cases": 1024
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 72.50285955397403,
+        "1000": {
+          "mean_length": 16.349294189319114,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 39.996737735281386,
+        "2000": {
+          "mean_length": 15.650440678267415,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 22.710277970392887,
+        "3000": {
+          "mean_length": 15.368313491686106,
           "cases": 1024
         }
       },
@@ -1418,30 +1418,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 69.70746079343631,
+        "1000": {
+          "mean_length": 22.125255900082806,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 36.20865335720954,
+        "2000": {
+          "mean_length": 21.034461291432617,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 28.470053014717983,
+        "3000": {
+          "mean_length": 20.592189516939428,
           "cases": 1024
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 130.38550769483135,
+        "1000": {
+          "mean_length": 50.916779940951486,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 119.8049674423091,
+        "2000": {
+          "mean_length": 22.715013464837206,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 112.56974031837302,
+        "3000": {
+          "mean_length": 21.243181340914486,
           "cases": 1024
         }
       },
@@ -1516,30 +1516,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 172.83265102043276,
+        "1000": {
+          "mean_length": 37.045823886814055,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 122.19704820280515,
+        "2000": {
+          "mean_length": 33.596790166816426,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 81.9682830518395,
+        "3000": {
+          "mean_length": 32.54454509757246,
           "cases": 1024
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 236.5738607957829,
+        "1000": {
+          "mean_length": 193.0563881545297,
           "cases": 1024
         },
-        "200": {
-          "mean_length": 224.6846360966822,
+        "2000": {
+          "mean_length": 182.2032469850754,
           "cases": 1024
         },
-        "300": {
-          "mean_length": 216.5738885978431,
+        "3000": {
+          "mean_length": 176.58863329371465,
           "cases": 1024
         }
       },
@@ -1616,30 +1616,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 839.0817071442731,
+        "1000": {
+          "mean_length": 787.5562505390433,
           "cases": 56
         },
-        "200": {
-          "mean_length": 825.4789558800919,
+        "2000": {
+          "mean_length": 765.5651136943563,
           "cases": 56
         },
-        "300": {
-          "mean_length": 816.002553177725,
+        "3000": {
+          "mean_length": 756.9403471249087,
           "cases": 56
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 1148.6635571636355,
+        "1000": {
+          "mean_length": 819.8598860869857,
           "cases": 56
         },
-        "200": {
-          "mean_length": 948.3983129371081,
+        "2000": {
+          "mean_length": 795.2391437243665,
           "cases": 56
         },
-        "300": {
-          "mean_length": 892.1103049297734,
+        "3000": {
+          "mean_length": 784.8812763591569,
           "cases": 56
         }
       },
@@ -1714,30 +1714,30 @@
         }
       },
       "NCS": {
-        "100": {
-          "mean_length": 2400.4914261635795,
+        "1000": {
+          "mean_length": 2154.0494344999975,
           "cases": 60
         },
-        "200": {
-          "mean_length": 2328.513246633468,
+        "2000": {
+          "mean_length": 2096.9399677644537,
           "cases": 60
         },
-        "300": {
-          "mean_length": 2279.6707239806406,
+        "3000": {
+          "mean_length": 2066.684968022878,
           "cases": 60
         }
       },
       "N2S": {
-        "100": {
-          "mean_length": 5633.11990295348,
+        "1000": {
+          "mean_length": 2262.2184471184796,
           "cases": 60
         },
-        "200": {
-          "mean_length": 3443.365875243514,
+        "2000": {
+          "mean_length": 2129.7260508548416,
           "cases": 60
         },
-        "300": {
-          "mean_length": 2839.389593114612,
+        "3000": {
+          "mean_length": 2088.2945753869762,
           "cases": 60
         }
       },
@@ -1886,9 +1886,9 @@
         }
       },
       "NCS": {
-        "100": {
-          "latency_ms": 711.5815891884267,
-          "throughput_cases_s": 10.950386426622671,
+        "1000": {
+          "latency_ms": 5354.285989422351,
+          "throughput_cases_s": 1.4538048312134815,
           "peak_allocated_mib": 28.3857421875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -1898,9 +1898,9 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 1240.5709493905306,
-          "throughput_cases_s": 6.284414594603723,
+        "2000": {
+          "latency_ms": 10535.836232826114,
+          "throughput_cases_s": 0.739459233318666,
           "peak_allocated_mib": 28.3857421875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -1910,9 +1910,9 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 1770.3896071761847,
-          "throughput_cases_s": 4.405678858969786,
+        "3000": {
+          "latency_ms": 15720.168587286025,
+          "throughput_cases_s": 0.4955733388689201,
           "peak_allocated_mib": 28.3857421875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -1924,10 +1924,10 @@
         }
       },
       "N2S": {
-        "100": {
-          "latency_ms": 574.4334841147065,
-          "throughput_cases_s": 13.614944865989731,
-          "peak_allocated_mib": 13.85693359375,
+        "1000": {
+          "latency_ms": 5561.1109030433,
+          "throughput_cases_s": 1.4069063289893824,
+          "peak_allocated_mib": 14.73583984375,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -1936,10 +1936,10 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 1146.0157604888082,
-          "throughput_cases_s": 6.817686581488887,
-          "peak_allocated_mib": 13.9560546875,
+        "2000": {
+          "latency_ms": 11132.0607943926,
+          "throughput_cases_s": 0.703025258850516,
+          "peak_allocated_mib": 15.7138671875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -1948,10 +1948,10 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 1717.7409105934203,
-          "throughput_cases_s": 4.546230029009126,
-          "peak_allocated_mib": 14.05517578125,
+        "3000": {
+          "latency_ms": 16710.232926299796,
+          "throughput_cases_s": 0.4685749586311759,
+          "peak_allocated_mib": 16.69189453125,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2106,9 +2106,9 @@
         }
       },
       "NCS": {
-        "100": {
-          "latency_ms": 1166.6537593118846,
-          "throughput_cases_s": 6.609276793376937,
+        "1000": {
+          "latency_ms": 7548.178508179262,
+          "throughput_cases_s": 1.014480254714419,
           "peak_allocated_mib": 60.2216796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2118,9 +2118,9 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 1884.5611526630819,
-          "throughput_cases_s": 4.093551919112331,
+        "2000": {
+          "latency_ms": 14661.585679510608,
+          "throughput_cases_s": 0.5224705042922728,
           "peak_allocated_mib": 60.2216796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2130,9 +2130,9 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 2602.6403959840536,
-          "throughput_cases_s": 2.962019277916511,
+        "3000": {
+          "latency_ms": 21775.65735951066,
+          "throughput_cases_s": 0.3515217851168139,
           "peak_allocated_mib": 60.2216796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2144,10 +2144,10 @@
         }
       },
       "N2S": {
-        "100": {
-          "latency_ms": 823.1745129451156,
-          "throughput_cases_s": 9.370473184431061,
-          "peak_allocated_mib": 19.8583984375,
+        "1000": {
+          "latency_ms": 7968.313900491921,
+          "throughput_cases_s": 0.9677506027907402,
+          "peak_allocated_mib": 20.7373046875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2156,10 +2156,10 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 1640.7053843140602,
-          "throughput_cases_s": 4.701785113622081,
-          "peak_allocated_mib": 19.95947265625,
+        "2000": {
+          "latency_ms": 15939.087753504282,
+          "throughput_cases_s": 0.4842189542066889,
+          "peak_allocated_mib": 21.71728515625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2168,10 +2168,10 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 2459.0792832896113,
-          "throughput_cases_s": 3.1367298593469934,
-          "peak_allocated_mib": 20.060546875,
+        "3000": {
+          "latency_ms": 23913.62987452885,
+          "throughput_cases_s": 0.32289931153602297,
+          "peak_allocated_mib": 22.697265625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2326,9 +2326,9 @@
         }
       },
       "NCS": {
-        "100": {
-          "latency_ms": 1576.3030918315053,
-          "throughput_cases_s": 4.875076126539211,
+        "1000": {
+          "latency_ms": 9571.175025776029,
+          "throughput_cases_s": 0.7754932895627787,
           "peak_allocated_mib": 106.8623046875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2338,9 +2338,9 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 2462.488265708089,
-          "throughput_cases_s": 3.1095243581007277,
+        "2000": {
+          "latency_ms": 18462.450727820396,
+          "throughput_cases_s": 0.4011104205454286,
           "peak_allocated_mib": 106.8623046875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2350,9 +2350,9 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 3350.2288926392794,
-          "throughput_cases_s": 2.2689054346114106,
+        "3000": {
+          "latency_ms": 27341.4661353454,
+          "throughput_cases_s": 0.27053421400392147,
           "peak_allocated_mib": 106.8623046875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2364,10 +2364,10 @@
         }
       },
       "N2S": {
-        "100": {
-          "latency_ms": 1081.475897692144,
-          "throughput_cases_s": 6.926083603923111,
-          "peak_allocated_mib": 30.65185546875,
+        "1000": {
+          "latency_ms": 10501.595314592123,
+          "throughput_cases_s": 0.7106941953762291,
+          "peak_allocated_mib": 31.53076171875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2376,10 +2376,10 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 2157.4049117043614,
-          "throughput_cases_s": 3.475517345893549,
-          "peak_allocated_mib": 30.7548828125,
+        "2000": {
+          "latency_ms": 21003.087607678026,
+          "throughput_cases_s": 0.35567161068999903,
+          "peak_allocated_mib": 32.5126953125,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2388,10 +2388,10 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 3233.953804243356,
-          "throughput_cases_s": 2.3190549166524637,
-          "peak_allocated_mib": 30.85791015625,
+        "3000": {
+          "latency_ms": 31495.70703227073,
+          "throughput_cases_s": 0.23741599248682732,
+          "peak_allocated_mib": 33.49462890625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2546,9 +2546,9 @@
         }
       },
       "NCS": {
-        "100": {
-          "latency_ms": 2234.4629392027855,
-          "throughput_cases_s": 3.4117417912930508,
+        "1000": {
+          "latency_ms": 12277.89497980848,
+          "throughput_cases_s": 0.5867233511374762,
           "peak_allocated_mib": 191.1796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2558,9 +2558,9 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 3401.424483396113,
-          "throughput_cases_s": 2.21082588302705,
+        "2000": {
+          "latency_ms": 23535.162360407412,
+          "throughput_cases_s": 0.30399197579501835,
           "peak_allocated_mib": 191.1796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2570,9 +2570,9 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 4564.157435670495,
-          "throughput_cases_s": 1.63079030043659,
+        "3000": {
+          "latency_ms": 34805.09736854583,
+          "throughput_cases_s": 0.20512472507664695,
           "peak_allocated_mib": 191.1796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2584,10 +2584,10 @@
         }
       },
       "N2S": {
-        "100": {
-          "latency_ms": 1535.3906396776438,
-          "throughput_cases_s": 4.739901869042321,
-          "peak_allocated_mib": 52.240234375,
+        "1000": {
+          "latency_ms": 14181.978051550686,
+          "throughput_cases_s": 0.514925848299142,
+          "peak_allocated_mib": 53.119140625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2596,10 +2596,10 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 3057.4731593951583,
-          "throughput_cases_s": 2.378912298535293,
-          "peak_allocated_mib": 52.345703125,
+        "2000": {
+          "latency_ms": 28378.876821137965,
+          "throughput_cases_s": 0.25771626733176695,
+          "peak_allocated_mib": 54.103515625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2608,10 +2608,10 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 4580.550757236779,
-          "throughput_cases_s": 1.588768930365368,
-          "peak_allocated_mib": 52.451171875,
+        "3000": {
+          "latency_ms": 42574.33940470219,
+          "throughput_cases_s": 0.17192299542535253,
+          "peak_allocated_mib": 55.087890625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2766,9 +2766,9 @@
         }
       },
       "NCS": {
-        "100": {
-          "latency_ms": 800.0647267326713,
-          "throughput_cases_s": 9.726939313738201,
+        "1000": {
+          "latency_ms": 5537.260926328599,
+          "throughput_cases_s": 1.413027792915176,
           "peak_allocated_mib": 28.3857421875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2778,9 +2778,9 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 1393.348041921854,
-          "throughput_cases_s": 5.5850199571041,
+        "2000": {
+          "latency_ms": 10897.912293672562,
+          "throughput_cases_s": 0.7181775001251505,
           "peak_allocated_mib": 28.3857421875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2790,9 +2790,9 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 1988.2847722619772,
-          "throughput_cases_s": 3.9175869197820212,
+        "3000": {
+          "latency_ms": 16263.255911879241,
+          "throughput_cases_s": 0.48122982786554813,
           "peak_allocated_mib": 28.3857421875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2804,10 +2804,10 @@
         }
       },
       "N2S": {
-        "100": {
-          "latency_ms": 558.4686957299709,
-          "throughput_cases_s": 14.024005275057918,
-          "peak_allocated_mib": 13.85693359375,
+        "1000": {
+          "latency_ms": 5633.8580581359565,
+          "throughput_cases_s": 1.3892869222387936,
+          "peak_allocated_mib": 14.73583984375,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2816,10 +2816,10 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 1113.5724484920502,
-          "throughput_cases_s": 7.023097074874433,
-          "peak_allocated_mib": 13.9560546875,
+        "2000": {
+          "latency_ms": 11274.487609043717,
+          "throughput_cases_s": 0.6946423589063115,
+          "peak_allocated_mib": 15.7138671875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2828,10 +2828,10 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 1669.5610582828522,
-          "throughput_cases_s": 4.684299424281666,
-          "peak_allocated_mib": 14.05517578125,
+        "3000": {
+          "latency_ms": 16922.324010636657,
+          "throughput_cases_s": 0.4627835799698275,
+          "peak_allocated_mib": 16.69189453125,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -2986,9 +2986,9 @@
         }
       },
       "NCS": {
-        "100": {
-          "latency_ms": 1183.306478895247,
-          "throughput_cases_s": 6.547412287773276,
+        "1000": {
+          "latency_ms": 7431.425843387842,
+          "throughput_cases_s": 1.0326700125298804,
           "peak_allocated_mib": 60.2216796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -2998,9 +2998,9 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 1911.1773064360023,
-          "throughput_cases_s": 4.059559157058561,
+        "2000": {
+          "latency_ms": 14429.11013122648,
+          "throughput_cases_s": 0.5316116309544355,
           "peak_allocated_mib": 60.2216796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -3010,9 +3010,9 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 2638.24057020247,
-          "throughput_cases_s": 2.9369744797400115,
+        "3000": {
+          "latency_ms": 21427.420927211642,
+          "throughput_cases_s": 0.3579391427172693,
           "peak_allocated_mib": 60.2216796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -3024,10 +3024,10 @@
         }
       },
       "N2S": {
-        "100": {
-          "latency_ms": 887.9440799355507,
-          "throughput_cases_s": 8.678448908575229,
-          "peak_allocated_mib": 19.8583984375,
+        "1000": {
+          "latency_ms": 8124.256146140397,
+          "throughput_cases_s": 0.949303937515893,
+          "peak_allocated_mib": 20.7373046875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3036,10 +3036,10 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 1768.709554336965,
-          "throughput_cases_s": 4.359166690214719,
-          "peak_allocated_mib": 19.95947265625,
+        "2000": {
+          "latency_ms": 16255.469229537994,
+          "throughput_cases_s": 0.47497633222122204,
+          "peak_allocated_mib": 21.71728515625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3048,10 +3048,10 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 2650.4577035084367,
-          "throughput_cases_s": 2.911818415901629,
-          "peak_allocated_mib": 20.060546875,
+        "3000": {
+          "latency_ms": 24392.787811812013,
+          "throughput_cases_s": 0.3167039665186957,
+          "peak_allocated_mib": 22.697265625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3206,9 +3206,9 @@
         }
       },
       "NCS": {
-        "100": {
-          "latency_ms": 1603.486472275108,
-          "throughput_cases_s": 4.752697963301829,
+        "1000": {
+          "latency_ms": 9542.386702261865,
+          "throughput_cases_s": 0.778082957371542,
           "peak_allocated_mib": 106.8623046875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -3218,9 +3218,9 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 2502.6927776634693,
-          "throughput_cases_s": 3.0322928857554823,
+        "2000": {
+          "latency_ms": 18396.274196449667,
+          "throughput_cases_s": 0.40260217637859763,
           "peak_allocated_mib": 106.8623046875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -3230,9 +3230,9 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 3402.88868220523,
-          "throughput_cases_s": 2.216853464863222,
+        "3000": {
+          "latency_ms": 27254.21994412318,
+          "throughput_cases_s": 0.2714381600667762,
           "peak_allocated_mib": 106.8623046875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -3244,10 +3244,10 @@
         }
       },
       "N2S": {
-        "100": {
-          "latency_ms": 1067.1771205961704,
-          "throughput_cases_s": 7.010987907348021,
-          "peak_allocated_mib": 30.65185546875,
+        "1000": {
+          "latency_ms": 10660.597305744886,
+          "throughput_cases_s": 0.7135202983832901,
+          "peak_allocated_mib": 31.53076171875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3256,10 +3256,10 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 2127.3570866324008,
-          "throughput_cases_s": 3.518166582818371,
-          "peak_allocated_mib": 30.7548828125,
+        "2000": {
+          "latency_ms": 21319.791718386114,
+          "throughput_cases_s": 0.3564147802179961,
+          "peak_allocated_mib": 32.5126953125,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3268,10 +3268,10 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 3188.111573457718,
-          "throughput_cases_s": 2.347441135533587,
-          "peak_allocated_mib": 30.85791015625,
+        "3000": {
+          "latency_ms": 31978.29440794885,
+          "throughput_cases_s": 0.23715647671899434,
+          "peak_allocated_mib": 33.49462890625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3426,9 +3426,9 @@
         }
       },
       "NCS": {
-        "100": {
-          "latency_ms": 2268.142322078347,
-          "throughput_cases_s": 3.3558127660906196,
+        "1000": {
+          "latency_ms": 12286.83303296566,
+          "throughput_cases_s": 0.5898123224735751,
           "peak_allocated_mib": 191.1796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -3438,9 +3438,9 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 3438.865005970001,
-          "throughput_cases_s": 2.178761242841107,
+        "2000": {
+          "latency_ms": 23534.353448543698,
+          "throughput_cases_s": 0.30582539605902365,
           "peak_allocated_mib": 191.1796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -3450,9 +3450,9 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 4611.143747344613,
-          "throughput_cases_s": 1.6057655136101752,
+        "3000": {
+          "latency_ms": 34796.85880476609,
+          "throughput_cases_s": 0.206366290811569,
           "peak_allocated_mib": 191.1796875,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
@@ -3464,10 +3464,10 @@
         }
       },
       "N2S": {
-        "100": {
-          "latency_ms": 1429.707239381969,
-          "throughput_cases_s": 5.079376498883807,
-          "peak_allocated_mib": 52.240234375,
+        "1000": {
+          "latency_ms": 13829.48397938162,
+          "throughput_cases_s": 0.5260406956461596,
+          "peak_allocated_mib": 53.119140625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3476,10 +3476,10 @@
           },
           "cases": 32
         },
-        "200": {
-          "latency_ms": 2849.2917134426534,
-          "throughput_cases_s": 2.5464092185446816,
-          "peak_allocated_mib": 52.345703125,
+        "2000": {
+          "latency_ms": 27671.145658474416,
+          "throughput_cases_s": 0.2634799219151988,
+          "peak_allocated_mib": 54.103515625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3488,10 +3488,10 @@
           },
           "cases": 32
         },
-        "300": {
-          "latency_ms": 4268.547339830548,
-          "throughput_cases_s": 1.6989836197726513,
-          "peak_allocated_mib": 52.451171875,
+        "3000": {
+          "latency_ms": 41509.10497363657,
+          "throughput_cases_s": 0.1757722928071879,
+          "peak_allocated_mib": 55.087890625,
           "hardware": {
             "gpu": "NVIDIA A800-SXM4-80GB",
             "torch": "2.3.0+cu121",
@@ -3549,17 +3549,17 @@
       },
       "NCS": {
         "cases": 10000,
-        "mean_difference": -0.005029608378984705,
-        "shorter": 4239,
-        "ties": 1247,
-        "longer": 4514
+        "mean_difference": 0.025310667252669193,
+        "shorter": 1998,
+        "ties": 1623,
+        "longer": 6379
       },
       "N2S": {
         "cases": 10000,
-        "mean_difference": -0.04633243012971262,
-        "shorter": 6023,
-        "ties": 616,
-        "longer": 3361
+        "mean_difference": 0.01999044936643479,
+        "shorter": 2384,
+        "ties": 1485,
+        "longer": 6131
       },
       "OR-Tools": {
         "cases": 10000,
@@ -3607,17 +3607,17 @@
       },
       "NCS": {
         "cases": 10000,
-        "mean_difference": 0.014912708086546198,
-        "shorter": 4116,
+        "mean_difference": 0.09561518409583714,
+        "shorter": 1969,
         "ties": 0,
-        "longer": 5884
+        "longer": 8031
       },
       "N2S": {
         "cases": 10000,
-        "mean_difference": -0.21102530966503755,
-        "shorter": 7660,
+        "mean_difference": 0.020882586286425704,
+        "shorter": 3816,
         "ties": 0,
-        "longer": 2340
+        "longer": 6184
       },
       "OR-Tools": {
         "cases": 10000,
@@ -3665,17 +3665,17 @@
       },
       "NCS": {
         "cases": 10000,
-        "mean_difference": -0.037586331034369314,
-        "shorter": 5393,
+        "mean_difference": 0.1395262614929753,
+        "shorter": 2030,
         "ties": 0,
-        "longer": 4607
+        "longer": 7970
       },
       "N2S": {
         "cases": 10000,
-        "mean_difference": -0.4675743277895097,
-        "shorter": 9110,
+        "mean_difference": -0.03521990163185407,
+        "shorter": 5169,
         "ties": 0,
-        "longer": 890
+        "longer": 4831
       },
       "OR-Tools": {
         "cases": 10000,
@@ -3723,17 +3723,17 @@
       },
       "NCS": {
         "cases": 10000,
-        "mean_difference": -0.11301112062624843,
-        "shorter": 6460,
+        "mean_difference": 0.19556095553924654,
+        "shorter": 2014,
         "ties": 0,
-        "longer": 3540
+        "longer": 7986
       },
       "N2S": {
         "cases": 10000,
-        "mean_difference": -1.2521785003369836,
-        "shorter": 9982,
+        "mean_difference": -0.2965029393360556,
+        "shorter": 8065,
         "ties": 0,
-        "longer": 18
+        "longer": 1935
       },
       "OR-Tools": {
         "cases": 10000,
@@ -3781,17 +3781,17 @@
       },
       "NCS": {
         "cases": 10000,
-        "mean_difference": -0.010853765594163749,
-        "shorter": 4167,
-        "ties": 2132,
-        "longer": 3701
+        "mean_difference": 0.02761282962997318,
+        "shorter": 1896,
+        "ties": 2670,
+        "longer": 5434
       },
       "N2S": {
         "cases": 10000,
-        "mean_difference": -0.053365197820123146,
-        "shorter": 5259,
-        "ties": 1438,
-        "longer": 3303
+        "mean_difference": 0.02607982636489254,
+        "shorter": 1817,
+        "ties": 2611,
+        "longer": 5572
       },
       "OR-Tools": {
         "cases": 10000,
@@ -3839,17 +3839,17 @@
       },
       "NCS": {
         "cases": 10000,
-        "mean_difference": 0.0730179579830255,
-        "shorter": 3615,
-        "ties": 4,
-        "longer": 6381
+        "mean_difference": 0.22095344563456096,
+        "shorter": 1398,
+        "ties": 3,
+        "longer": 8599
       },
       "N2S": {
         "cases": 10000,
-        "mean_difference": -0.20760212548175463,
-        "shorter": 6895,
+        "mean_difference": 0.15831508048087134,
+        "shorter": 2529,
         "ties": 0,
-        "longer": 3105
+        "longer": 7471
       },
       "OR-Tools": {
         "cases": 10000,
@@ -3897,17 +3897,17 @@
       },
       "NCS": {
         "cases": 10000,
-        "mean_difference": 0.07543749263525185,
-        "shorter": 4027,
+        "mean_difference": 0.40124015886867787,
+        "shorter": 894,
         "ties": 0,
-        "longer": 5973
+        "longer": 9106
       },
       "N2S": {
         "cases": 10000,
-        "mean_difference": -0.31279079323265013,
-        "shorter": 7497,
+        "mean_difference": 0.3433949375062226,
+        "shorter": 1477,
         "ties": 0,
-        "longer": 2503
+        "longer": 8523
       },
       "OR-Tools": {
         "cases": 10000,
@@ -3955,17 +3955,17 @@
       },
       "NCS": {
         "cases": 10000,
-        "mean_difference": -0.8356515150395084,
-        "shorter": 9246,
+        "mean_difference": 0.44451331157038715,
+        "shorter": 1425,
         "ties": 0,
-        "longer": 754
+        "longer": 8575
       },
       "N2S": {
         "cases": 10000,
-        "mean_difference": -0.9521992338602455,
-        "shorter": 9441,
+        "mean_difference": 0.45456234004308116,
+        "shorter": 1344,
         "ties": 0,
-        "longer": 559
+        "longer": 8656
       },
       "OR-Tools": {
         "cases": 10000,
@@ -4013,17 +4013,17 @@
       },
       "NCS": {
         "cases": 1024,
-        "mean_difference": -0.6333677674839747,
-        "shorter": 989,
+        "mean_difference": -0.03387108914646452,
+        "shorter": 521,
         "ties": 0,
-        "longer": 35
+        "longer": 503
       },
       "N2S": {
         "cases": 1024,
-        "mean_difference": -3.4203318615211398,
-        "shorter": 1024,
+        "mean_difference": -0.9055868237303258,
+        "shorter": 1018,
         "ties": 0,
-        "longer": 0
+        "longer": 6
       },
       "OR-Tools": {
         "cases": 1024,
@@ -4071,14 +4071,14 @@
       },
       "NCS": {
         "cases": 1024,
-        "mean_difference": -1.931494952557666,
-        "shorter": 1024,
+        "mean_difference": -0.8662321742226876,
+        "shorter": 998,
         "ties": 0,
-        "longer": 0
+        "longer": 26
       },
       "N2S": {
         "cases": 1024,
-        "mean_difference": -9.649433800893776,
+        "mean_difference": -1.9857313998829247,
         "shorter": 1024,
         "ties": 0,
         "longer": 0
@@ -4123,14 +4123,14 @@
       },
       "NCS": {
         "cases": 1024,
-        "mean_difference": -5.784749714592973,
+        "mean_difference": -3.8165887707594237,
         "shorter": 1024,
         "ties": 0,
         "longer": 0
       },
       "N2S": {
         "cases": 1024,
-        "mean_difference": -38.04784650279764,
+        "mean_difference": -4.8392561886946766,
         "shorter": 1024,
         "ties": 0,
         "longer": 0
@@ -4175,14 +4175,14 @@
       },
       "NCS": {
         "cases": 1024,
-        "mean_difference": -12.83483286178639,
+        "mean_difference": -10.2496219346715,
         "shorter": 1024,
         "ties": 0,
         "longer": 0
       },
       "N2S": {
         "cases": 1024,
-        "mean_difference": -105.05091629088109,
+        "mean_difference": -11.130787293538408,
         "shorter": 1024,
         "ties": 0,
         "longer": 0
@@ -4227,17 +4227,17 @@
       },
       "NCS": {
         "cases": 1024,
-        "mean_difference": -0.6735216202059148,
-        "shorter": 932,
+        "mean_difference": 0.3987417658567072,
+        "shorter": 145,
         "ties": 0,
-        "longer": 92
+        "longer": 879
       },
       "N2S": {
         "cases": 1024,
-        "mean_difference": -0.7878227404967808,
-        "shorter": 935,
+        "mean_difference": 0.4256502586241192,
+        "shorter": 126,
         "ties": 0,
-        "longer": 89
+        "longer": 898
       },
       "OR-Tools": {
         "cases": 1024,
@@ -4285,17 +4285,17 @@
       },
       "NCS": {
         "cases": 1024,
-        "mean_difference": -2.5589800138288954,
-        "shorter": 1023,
+        "mean_difference": 0.35743468548594,
+        "shorter": 219,
         "ties": 0,
-        "longer": 1
+        "longer": 805
       },
       "N2S": {
         "cases": 1024,
-        "mean_difference": -7.057431780740398,
-        "shorter": 1024,
+        "mean_difference": 0.28453269796638686,
+        "shorter": 293,
         "ties": 0,
-        "longer": 0
+        "longer": 731
       },
       "OR-Tools": {
         "cases": 1024,
@@ -4343,17 +4343,17 @@
       },
       "NCS": {
         "cases": 1024,
-        "mean_difference": -8.74500117833827,
-        "shorter": 1024,
+        "mean_difference": -0.8671376805597167,
+        "shorter": 924,
         "ties": 0,
-        "longer": 0
+        "longer": 100
       },
       "N2S": {
         "cases": 1024,
-        "mean_difference": -92.8446884819933,
-        "shorter": 1024,
+        "mean_difference": -1.5181295045347742,
+        "shorter": 1007,
         "ties": 0,
-        "longer": 0
+        "longer": 17
       },
       "OR-Tools": {
         "cases": 1024,
@@ -4401,14 +4401,14 @@
       },
       "NCS": {
         "cases": 1024,
-        "mean_difference": -55.35958488258379,
+        "mean_difference": -5.935846928316749,
         "shorter": 1024,
         "ties": 0,
         "longer": 0
       },
       "N2S": {
         "cases": 1024,
-        "mean_difference": -189.9651904285874,
+        "mean_difference": -149.9799351244589,
         "shorter": 1024,
         "ties": 0,
         "longer": 0
@@ -4459,17 +4459,17 @@
       },
       "NCS": {
         "cases": 56,
-        "mean_difference": 11.639377824335371,
-        "shorter": 19,
+        "mean_difference": 70.70158387715169,
+        "shorter": 1,
         "ties": 0,
-        "longer": 37
+        "longer": 55
       },
       "N2S": {
         "cases": 56,
-        "mean_difference": -64.46837392771305,
-        "shorter": 50,
+        "mean_difference": 42.7606546429034,
+        "shorter": 9,
         "ties": 0,
-        "longer": 6
+        "longer": 47
       },
       "OR-Tools": {
         "cases": 56,
@@ -4517,17 +4517,17 @@
       },
       "NCS": {
         "cases": 60,
-        "mean_difference": -290.87549052568954,
-        "shorter": 60,
+        "mean_difference": -77.88973456792702,
+        "shorter": 47,
         "ties": 0,
-        "longer": 0
+        "longer": 13
       },
       "N2S": {
         "cases": 60,
-        "mean_difference": -850.5943596596616,
-        "shorter": 60,
+        "mean_difference": -99.49934193202495,
+        "shorter": 46,
         "ties": 0,
-        "longer": 0
+        "longer": 14
       },
       "OR-Tools": {
         "cases": 60,
@@ -4968,60 +4968,33 @@
     "constructive_updates": 800,
     "constructive_examples": 409600,
     "native_search_budgets": [
-      100,
-      200,
-      300
+      1000,
+      2000,
+      3000
     ]
   },
   "ranks": {
     "main": {
       "by_group": {
         "eight-020": {
-          "CAADRL": 1.0,
+          "CAADRL": 3.0,
           "Heter": 6.0,
           "POMO": 7.0,
-          "NCS": 2.0,
-          "N2S": 5.0,
-          "OR-Tools": 3.0,
-          "LKH-3": 4.0
+          "NCS": 1.0,
+          "N2S": 2.0,
+          "OR-Tools": 4.0,
+          "LKH-3": 5.0
         },
         "eight-050": {
-          "CAADRL": 2.0,
+          "CAADRL": 3.0,
           "Heter": 7.0,
           "POMO": 5.0,
           "NCS": 1.0,
-          "N2S": 3.0,
+          "N2S": 2.0,
           "OR-Tools": 6.0,
           "LKH-3": 4.0
         },
         "eight-080": {
-          "CAADRL": 1.0,
-          "Heter": 7.0,
-          "POMO": 4.0,
-          "NCS": 2.0,
-          "N2S": 5.0,
-          "OR-Tools": 6.0,
-          "LKH-3": 3.0
-        },
-        "eight-120": {
-          "CAADRL": 1.0,
-          "Heter": 7.0,
-          "POMO": 4.0,
-          "NCS": 2.0,
-          "N2S": 6.0,
-          "OR-Tools": 5.0,
-          "LKH-3": 3.0
-        },
-        "uniform-020": {
-          "CAADRL": 1.0,
-          "Heter": 6.0,
-          "POMO": 7.0,
-          "NCS": 3.0,
-          "N2S": 5.0,
-          "OR-Tools": 4.0,
-          "LKH-3": 2.0
-        },
-        "uniform-050": {
           "CAADRL": 2.0,
           "Heter": 7.0,
           "POMO": 5.0,
@@ -5030,78 +5003,114 @@
           "OR-Tools": 6.0,
           "LKH-3": 4.0
         },
-        "uniform-080": {
+        "eight-120": {
           "CAADRL": 2.0,
+          "Heter": 7.0,
+          "POMO": 5.0,
+          "NCS": 1.0,
+          "N2S": 3.0,
+          "OR-Tools": 6.0,
+          "LKH-3": 4.0
+        },
+        "uniform-020": {
+          "CAADRL": 3.0,
+          "Heter": 6.0,
+          "POMO": 7.0,
+          "NCS": 1.0,
+          "N2S": 2.0,
+          "OR-Tools": 5.0,
+          "LKH-3": 4.0
+        },
+        "uniform-050": {
+          "CAADRL": 3.0,
+          "Heter": 7.0,
+          "POMO": 5.0,
+          "NCS": 1.0,
+          "N2S": 2.0,
+          "OR-Tools": 6.0,
+          "LKH-3": 4.0
+        },
+        "uniform-080": {
+          "CAADRL": 3.0,
           "Heter": 7.0,
           "POMO": 4.0,
           "NCS": 1.0,
-          "N2S": 3.0,
+          "N2S": 2.0,
           "OR-Tools": 6.0,
           "LKH-3": 5.0
         },
         "uniform-120": {
-          "CAADRL": 1.0,
+          "CAADRL": 3.0,
           "Heter": 7.0,
-          "POMO": 2.0,
-          "NCS": 4.0,
-          "N2S": 5.0,
+          "POMO": 4.0,
+          "NCS": 2.0,
+          "N2S": 1.0,
           "OR-Tools": 6.0,
-          "LKH-3": 3.0
+          "LKH-3": 5.0
         }
       },
       "average": {
-        "CAADRL": 1.375,
+        "CAADRL": 2.75,
         "Heter": 6.75,
-        "POMO": 4.75,
-        "NCS": 2.0,
-        "N2S": 4.375,
-        "OR-Tools": 5.25,
-        "LKH-3": 3.5
+        "POMO": 5.25,
+        "NCS": 1.125,
+        "N2S": 2.125,
+        "OR-Tools": 5.625,
+        "LKH-3": 4.375
       }
     },
     "public": {
       "by_group": {
         "lilim-100": {
-          "CAADRL": 4.0,
+          "CAADRL": 5.0,
           "Heter": 7.0,
-          "POMO": 5.0,
-          "NCS": 3.0,
-          "N2S": 6.0,
-          "OR-Tools": 2.0,
+          "POMO": 6.0,
+          "NCS": 2.0,
+          "N2S": 3.0,
+          "OR-Tools": 4.0,
           "LKH-3": 1.0
         },
         "lilim-200": {
           "CAADRL": 2.0,
           "Heter": 7.0,
-          "POMO": 5.0,
+          "POMO": 6.0,
           "NCS": 4.0,
-          "N2S": 6.0,
+          "N2S": 5.0,
           "OR-Tools": 3.0,
           "LKH-3": 1.0
         }
       },
       "average": {
-        "CAADRL": 3.0,
+        "CAADRL": 3.5,
         "Heter": 7.0,
-        "POMO": 5.0,
-        "NCS": 3.5,
-        "N2S": 6.0,
-        "OR-Tools": 2.5,
+        "POMO": 6.0,
+        "NCS": 3.0,
+        "N2S": 4.0,
+        "OR-Tools": 3.5,
         "LKH-3": 1.0
       }
     },
     "main_cluster": {
       "by_group": {
         "eight-020": {
-          "CAADRL": 1.0,
+          "CAADRL": 3.0,
           "Heter": 6.0,
           "POMO": 7.0,
-          "NCS": 2.0,
-          "N2S": 5.0,
-          "OR-Tools": 3.0,
-          "LKH-3": 4.0
+          "NCS": 1.0,
+          "N2S": 2.0,
+          "OR-Tools": 4.0,
+          "LKH-3": 5.0
         },
         "eight-050": {
+          "CAADRL": 3.0,
+          "Heter": 7.0,
+          "POMO": 5.0,
+          "NCS": 1.0,
+          "N2S": 2.0,
+          "OR-Tools": 6.0,
+          "LKH-3": 4.0
+        },
+        "eight-080": {
           "CAADRL": 2.0,
           "Heter": 7.0,
           "POMO": 5.0,
@@ -5110,82 +5119,73 @@
           "OR-Tools": 6.0,
           "LKH-3": 4.0
         },
-        "eight-080": {
-          "CAADRL": 1.0,
-          "Heter": 7.0,
-          "POMO": 4.0,
-          "NCS": 2.0,
-          "N2S": 5.0,
-          "OR-Tools": 6.0,
-          "LKH-3": 3.0
-        },
         "eight-120": {
-          "CAADRL": 1.0,
+          "CAADRL": 2.0,
           "Heter": 7.0,
-          "POMO": 4.0,
-          "NCS": 2.0,
-          "N2S": 6.0,
-          "OR-Tools": 5.0,
-          "LKH-3": 3.0
+          "POMO": 5.0,
+          "NCS": 1.0,
+          "N2S": 3.0,
+          "OR-Tools": 6.0,
+          "LKH-3": 4.0
         }
       },
       "average": {
-        "CAADRL": 1.25,
+        "CAADRL": 2.5,
         "Heter": 6.75,
-        "POMO": 5.0,
-        "NCS": 1.75,
-        "N2S": 4.75,
-        "OR-Tools": 5.0,
-        "LKH-3": 3.5
+        "POMO": 5.5,
+        "NCS": 1.0,
+        "N2S": 2.5,
+        "OR-Tools": 5.5,
+        "LKH-3": 4.25
       }
     },
     "main_uniform": {
       "by_group": {
         "uniform-020": {
-          "CAADRL": 1.0,
+          "CAADRL": 3.0,
           "Heter": 6.0,
           "POMO": 7.0,
-          "NCS": 3.0,
-          "N2S": 5.0,
-          "OR-Tools": 4.0,
-          "LKH-3": 2.0
+          "NCS": 1.0,
+          "N2S": 2.0,
+          "OR-Tools": 5.0,
+          "LKH-3": 4.0
         },
         "uniform-050": {
-          "CAADRL": 2.0,
+          "CAADRL": 3.0,
           "Heter": 7.0,
           "POMO": 5.0,
           "NCS": 1.0,
-          "N2S": 3.0,
+          "N2S": 2.0,
           "OR-Tools": 6.0,
           "LKH-3": 4.0
         },
         "uniform-080": {
-          "CAADRL": 2.0,
+          "CAADRL": 3.0,
           "Heter": 7.0,
           "POMO": 4.0,
           "NCS": 1.0,
-          "N2S": 3.0,
+          "N2S": 2.0,
           "OR-Tools": 6.0,
           "LKH-3": 5.0
         },
         "uniform-120": {
-          "CAADRL": 1.0,
+          "CAADRL": 3.0,
           "Heter": 7.0,
-          "POMO": 2.0,
-          "NCS": 4.0,
-          "N2S": 5.0,
+          "POMO": 4.0,
+          "NCS": 2.0,
+          "N2S": 1.0,
           "OR-Tools": 6.0,
-          "LKH-3": 3.0
+          "LKH-3": 5.0
         }
       },
       "average": {
-        "CAADRL": 1.5,
+        "CAADRL": 3.0,
         "Heter": 6.75,
-        "POMO": 4.5,
-        "NCS": 2.25,
-        "N2S": 4.0,
-        "OR-Tools": 5.5,
-        "LKH-3": 3.5
+        "POMO": 5.0,
+        "NCS": 1.25,
+        "N2S": 1.75,
+        "OR-Tools": 5.75,
+        "LKH-3": 4.5
       }
     },
     "transfer_cluster": {
@@ -5194,209 +5194,111 @@
           "CAADRL": 1.0,
           "Heter": 7.0,
           "POMO": 4.0,
-          "NCS": 3.0,
-          "N2S": 6.0,
-          "OR-Tools": 5.0,
-          "LKH-3": 2.0
+          "NCS": 2.0,
+          "N2S": 5.0,
+          "OR-Tools": 6.0,
+          "LKH-3": 3.0
         },
         "transfer-8-300": {
           "CAADRL": 2.0,
-          "Heter": 6.0,
-          "POMO": 3.0,
-          "NCS": 5.0,
-          "N2S": 7.0,
-          "OR-Tools": 4.0,
+          "Heter": 7.0,
+          "POMO": 4.0,
+          "NCS": 3.0,
+          "N2S": 6.0,
+          "OR-Tools": 5.0,
           "LKH-3": 1.0
         },
         "transfer-8-500": {
           "CAADRL": 2.0,
-          "Heter": 6.0,
+          "Heter": 7.0,
           "POMO": 4.0,
           "NCS": 5.0,
-          "N2S": 7.0,
+          "N2S": 6.0,
           "OR-Tools": 3.0,
           "LKH-3": 1.0
         },
         "transfer-8-800": {
           "CAADRL": 2.0,
-          "Heter": 6.0,
+          "Heter": 7.0,
           "POMO": 4.0,
           "NCS": 5.0,
-          "N2S": 7.0,
+          "N2S": 6.0,
           "OR-Tools": 3.0,
           "LKH-3": 1.0
         }
       },
       "average": {
         "CAADRL": 1.75,
-        "Heter": 6.25,
-        "POMO": 3.75,
-        "NCS": 4.5,
-        "N2S": 6.75,
-        "OR-Tools": 3.75,
-        "LKH-3": 1.25
+        "Heter": 7.0,
+        "POMO": 4.0,
+        "NCS": 3.75,
+        "N2S": 5.75,
+        "OR-Tools": 4.25,
+        "LKH-3": 1.5
       }
     },
     "transfer_uniform": {
       "by_group": {
         "transfer-1-100": {
-          "CAADRL": 1.0,
+          "CAADRL": 3.0,
           "Heter": 7.0,
-          "POMO": 2.0,
-          "NCS": 4.0,
-          "N2S": 5.0,
+          "POMO": 4.0,
+          "NCS": 2.0,
+          "N2S": 1.0,
           "OR-Tools": 6.0,
-          "LKH-3": 3.0
+          "LKH-3": 5.0
         },
         "transfer-1-200": {
-          "CAADRL": 1.0,
+          "CAADRL": 3.0,
           "Heter": 7.0,
-          "POMO": 3.0,
-          "NCS": 5.0,
-          "N2S": 6.0,
-          "OR-Tools": 4.0,
-          "LKH-3": 2.0
+          "POMO": 5.0,
+          "NCS": 1.0,
+          "N2S": 2.0,
+          "OR-Tools": 6.0,
+          "LKH-3": 4.0
         },
         "transfer-1-300": {
           "CAADRL": 1.0,
-          "Heter": 6.0,
-          "POMO": 4.0,
-          "NCS": 5.0,
-          "N2S": 7.0,
-          "OR-Tools": 3.0,
+          "Heter": 7.0,
+          "POMO": 6.0,
+          "NCS": 3.0,
+          "N2S": 4.0,
+          "OR-Tools": 5.0,
           "LKH-3": 2.0
         },
         "transfer-1-500": {
           "CAADRL": 2.0,
-          "Heter": 5.0,
+          "Heter": 6.0,
           "POMO": 4.0,
-          "NCS": 6.0,
+          "NCS": 5.0,
           "N2S": 7.0,
           "OR-Tools": 3.0,
           "LKH-3": 1.0
         }
       },
       "average": {
-        "CAADRL": 1.25,
-        "Heter": 6.25,
-        "POMO": 3.25,
-        "NCS": 5.0,
-        "N2S": 6.25,
-        "OR-Tools": 4.0,
-        "LKH-3": 2.0
+        "CAADRL": 2.25,
+        "Heter": 6.75,
+        "POMO": 4.75,
+        "NCS": 2.75,
+        "N2S": 3.5,
+        "OR-Tools": 5.0,
+        "LKH-3": 3.0
       }
     }
   },
   "main_step_ranks": {
     "cluster": {
-      "100": {
+      "1000": {
         "by_group": {
           "eight-020": {
-            "CAADRL": 1.0,
+            "CAADRL": 2.0,
             "Heter": 6.0,
             "POMO": 7.0,
-            "NCS": 2.0,
-            "N2S": 5.0,
-            "OR-Tools": 3.0,
-            "LKH-3": 4.0
-          },
-          "eight-050": {
-            "CAADRL": 1.0,
-            "Heter": 7.0,
-            "POMO": 4.0,
-            "NCS": 2.0,
-            "N2S": 5.0,
-            "OR-Tools": 6.0,
-            "LKH-3": 3.0
-          },
-          "eight-080": {
-            "CAADRL": 1.0,
-            "Heter": 7.0,
-            "POMO": 4.0,
-            "NCS": 2.0,
-            "N2S": 6.0,
-            "OR-Tools": 5.0,
-            "LKH-3": 3.0
-          },
-          "eight-120": {
-            "CAADRL": 1.0,
-            "Heter": 6.0,
-            "POMO": 4.0,
-            "NCS": 2.0,
-            "N2S": 7.0,
-            "OR-Tools": 5.0,
-            "LKH-3": 3.0
-          }
-        },
-        "average": {
-          "CAADRL": 1.0,
-          "Heter": 6.5,
-          "POMO": 4.75,
-          "NCS": 2.0,
-          "N2S": 5.75,
-          "OR-Tools": 4.75,
-          "LKH-3": 3.25
-        }
-      },
-      "200": {
-        "by_group": {
-          "eight-020": {
-            "CAADRL": 1.0,
-            "Heter": 6.0,
-            "POMO": 7.0,
-            "NCS": 2.0,
-            "N2S": 5.0,
-            "OR-Tools": 3.0,
-            "LKH-3": 4.0
-          },
-          "eight-050": {
-            "CAADRL": 1.0,
-            "Heter": 7.0,
-            "POMO": 5.0,
-            "NCS": 2.0,
+            "NCS": 1.0,
             "N2S": 3.0,
-            "OR-Tools": 6.0,
-            "LKH-3": 4.0
-          },
-          "eight-080": {
-            "CAADRL": 1.0,
-            "Heter": 7.0,
-            "POMO": 4.0,
-            "NCS": 2.0,
-            "N2S": 5.0,
-            "OR-Tools": 6.0,
-            "LKH-3": 3.0
-          },
-          "eight-120": {
-            "CAADRL": 1.0,
-            "Heter": 7.0,
-            "POMO": 4.0,
-            "NCS": 2.0,
-            "N2S": 6.0,
-            "OR-Tools": 5.0,
-            "LKH-3": 3.0
-          }
-        },
-        "average": {
-          "CAADRL": 1.0,
-          "Heter": 6.75,
-          "POMO": 5.0,
-          "NCS": 2.0,
-          "N2S": 4.75,
-          "OR-Tools": 5.0,
-          "LKH-3": 3.5
-        }
-      },
-      "300": {
-        "by_group": {
-          "eight-020": {
-            "CAADRL": 1.0,
-            "Heter": 6.0,
-            "POMO": 7.0,
-            "NCS": 2.0,
-            "N2S": 5.0,
-            "OR-Tools": 3.0,
-            "LKH-3": 4.0
+            "OR-Tools": 4.0,
+            "LKH-3": 5.0
           },
           "eight-050": {
             "CAADRL": 2.0,
@@ -5408,181 +5310,279 @@
             "LKH-3": 4.0
           },
           "eight-080": {
-            "CAADRL": 1.0,
+            "CAADRL": 2.0,
             "Heter": 7.0,
-            "POMO": 4.0,
-            "NCS": 2.0,
-            "N2S": 5.0,
+            "POMO": 5.0,
+            "NCS": 1.0,
+            "N2S": 3.0,
             "OR-Tools": 6.0,
-            "LKH-3": 3.0
+            "LKH-3": 4.0
           },
           "eight-120": {
-            "CAADRL": 1.0,
+            "CAADRL": 2.0,
             "Heter": 7.0,
             "POMO": 4.0,
-            "NCS": 2.0,
-            "N2S": 6.0,
-            "OR-Tools": 5.0,
+            "NCS": 1.0,
+            "N2S": 5.0,
+            "OR-Tools": 6.0,
             "LKH-3": 3.0
           }
         },
         "average": {
-          "CAADRL": 1.25,
+          "CAADRL": 2.0,
           "Heter": 6.75,
-          "POMO": 5.0,
-          "NCS": 1.75,
-          "N2S": 4.75,
-          "OR-Tools": 5.0,
-          "LKH-3": 3.5
+          "POMO": 5.25,
+          "NCS": 1.0,
+          "N2S": 3.5,
+          "OR-Tools": 5.5,
+          "LKH-3": 4.0
+        }
+      },
+      "2000": {
+        "by_group": {
+          "eight-020": {
+            "CAADRL": 3.0,
+            "Heter": 6.0,
+            "POMO": 7.0,
+            "NCS": 1.0,
+            "N2S": 2.0,
+            "OR-Tools": 4.0,
+            "LKH-3": 5.0
+          },
+          "eight-050": {
+            "CAADRL": 2.0,
+            "Heter": 7.0,
+            "POMO": 5.0,
+            "NCS": 1.0,
+            "N2S": 3.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 4.0
+          },
+          "eight-080": {
+            "CAADRL": 2.0,
+            "Heter": 7.0,
+            "POMO": 5.0,
+            "NCS": 1.0,
+            "N2S": 3.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 4.0
+          },
+          "eight-120": {
+            "CAADRL": 2.0,
+            "Heter": 7.0,
+            "POMO": 5.0,
+            "NCS": 1.0,
+            "N2S": 3.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 4.0
+          }
+        },
+        "average": {
+          "CAADRL": 2.25,
+          "Heter": 6.75,
+          "POMO": 5.5,
+          "NCS": 1.0,
+          "N2S": 2.75,
+          "OR-Tools": 5.5,
+          "LKH-3": 4.25
+        }
+      },
+      "3000": {
+        "by_group": {
+          "eight-020": {
+            "CAADRL": 3.0,
+            "Heter": 6.0,
+            "POMO": 7.0,
+            "NCS": 1.0,
+            "N2S": 2.0,
+            "OR-Tools": 4.0,
+            "LKH-3": 5.0
+          },
+          "eight-050": {
+            "CAADRL": 3.0,
+            "Heter": 7.0,
+            "POMO": 5.0,
+            "NCS": 1.0,
+            "N2S": 2.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 4.0
+          },
+          "eight-080": {
+            "CAADRL": 2.0,
+            "Heter": 7.0,
+            "POMO": 5.0,
+            "NCS": 1.0,
+            "N2S": 3.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 4.0
+          },
+          "eight-120": {
+            "CAADRL": 2.0,
+            "Heter": 7.0,
+            "POMO": 5.0,
+            "NCS": 1.0,
+            "N2S": 3.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 4.0
+          }
+        },
+        "average": {
+          "CAADRL": 2.5,
+          "Heter": 6.75,
+          "POMO": 5.5,
+          "NCS": 1.0,
+          "N2S": 2.5,
+          "OR-Tools": 5.5,
+          "LKH-3": 4.25
         }
       }
     },
     "uniform": {
-      "100": {
+      "1000": {
         "by_group": {
           "uniform-020": {
-            "CAADRL": 1.0,
+            "CAADRL": 3.0,
             "Heter": 6.0,
             "POMO": 7.0,
-            "NCS": 3.0,
-            "N2S": 5.0,
-            "OR-Tools": 4.0,
-            "LKH-3": 2.0
-          },
-          "uniform-050": {
-            "CAADRL": 1.0,
-            "Heter": 7.0,
-            "POMO": 4.0,
-            "NCS": 2.0,
-            "N2S": 5.0,
-            "OR-Tools": 6.0,
-            "LKH-3": 3.0
-          },
-          "uniform-080": {
-            "CAADRL": 1.0,
-            "Heter": 7.0,
-            "POMO": 3.0,
-            "NCS": 2.0,
-            "N2S": 5.0,
-            "OR-Tools": 6.0,
+            "NCS": 1.0,
+            "N2S": 2.0,
+            "OR-Tools": 5.0,
             "LKH-3": 4.0
           },
-          "uniform-120": {
-            "CAADRL": 1.0,
-            "Heter": 7.0,
-            "POMO": 2.0,
-            "NCS": 5.0,
-            "N2S": 6.0,
-            "OR-Tools": 4.0,
-            "LKH-3": 3.0
-          }
-        },
-        "average": {
-          "CAADRL": 1.0,
-          "Heter": 6.75,
-          "POMO": 4.0,
-          "NCS": 3.0,
-          "N2S": 5.25,
-          "OR-Tools": 5.0,
-          "LKH-3": 3.0
-        }
-      },
-      "200": {
-        "by_group": {
-          "uniform-020": {
-            "CAADRL": 1.0,
-            "Heter": 6.0,
-            "POMO": 7.0,
-            "NCS": 3.0,
-            "N2S": 5.0,
-            "OR-Tools": 4.0,
-            "LKH-3": 2.0
-          },
           "uniform-050": {
-            "CAADRL": 2.0,
+            "CAADRL": 3.0,
             "Heter": 7.0,
             "POMO": 5.0,
             "NCS": 1.0,
-            "N2S": 3.0,
+            "N2S": 2.0,
             "OR-Tools": 6.0,
             "LKH-3": 4.0
           },
           "uniform-080": {
-            "CAADRL": 2.0,
+            "CAADRL": 3.0,
             "Heter": 7.0,
-            "POMO": 3.0,
+            "POMO": 4.0,
             "NCS": 1.0,
-            "N2S": 4.0,
+            "N2S": 2.0,
             "OR-Tools": 6.0,
             "LKH-3": 5.0
           },
           "uniform-120": {
-            "CAADRL": 1.0,
+            "CAADRL": 3.0,
             "Heter": 7.0,
-            "POMO": 2.0,
-            "NCS": 4.0,
-            "N2S": 5.0,
+            "POMO": 4.0,
+            "NCS": 1.0,
+            "N2S": 2.0,
             "OR-Tools": 6.0,
-            "LKH-3": 3.0
+            "LKH-3": 5.0
           }
         },
         "average": {
-          "CAADRL": 1.5,
+          "CAADRL": 3.0,
           "Heter": 6.75,
-          "POMO": 4.25,
-          "NCS": 2.25,
-          "N2S": 4.25,
-          "OR-Tools": 5.5,
-          "LKH-3": 3.5
+          "POMO": 5.0,
+          "NCS": 1.0,
+          "N2S": 2.0,
+          "OR-Tools": 5.75,
+          "LKH-3": 4.5
         }
       },
-      "300": {
+      "2000": {
         "by_group": {
           "uniform-020": {
-            "CAADRL": 1.0,
+            "CAADRL": 3.0,
             "Heter": 6.0,
             "POMO": 7.0,
-            "NCS": 3.0,
-            "N2S": 5.0,
-            "OR-Tools": 4.0,
-            "LKH-3": 2.0
+            "NCS": 1.0,
+            "N2S": 2.0,
+            "OR-Tools": 5.0,
+            "LKH-3": 4.0
           },
           "uniform-050": {
-            "CAADRL": 2.0,
+            "CAADRL": 3.0,
             "Heter": 7.0,
             "POMO": 5.0,
             "NCS": 1.0,
-            "N2S": 3.0,
+            "N2S": 2.0,
             "OR-Tools": 6.0,
             "LKH-3": 4.0
           },
           "uniform-080": {
-            "CAADRL": 2.0,
+            "CAADRL": 3.0,
             "Heter": 7.0,
             "POMO": 4.0,
             "NCS": 1.0,
-            "N2S": 3.0,
+            "N2S": 2.0,
             "OR-Tools": 6.0,
             "LKH-3": 5.0
           },
           "uniform-120": {
-            "CAADRL": 1.0,
+            "CAADRL": 3.0,
             "Heter": 7.0,
-            "POMO": 2.0,
-            "NCS": 4.0,
-            "N2S": 5.0,
+            "POMO": 4.0,
+            "NCS": 2.0,
+            "N2S": 1.0,
             "OR-Tools": 6.0,
-            "LKH-3": 3.0
+            "LKH-3": 5.0
           }
         },
         "average": {
-          "CAADRL": 1.5,
+          "CAADRL": 3.0,
           "Heter": 6.75,
-          "POMO": 4.5,
-          "NCS": 2.25,
-          "N2S": 4.0,
-          "OR-Tools": 5.5,
-          "LKH-3": 3.5
+          "POMO": 5.0,
+          "NCS": 1.25,
+          "N2S": 1.75,
+          "OR-Tools": 5.75,
+          "LKH-3": 4.5
+        }
+      },
+      "3000": {
+        "by_group": {
+          "uniform-020": {
+            "CAADRL": 3.0,
+            "Heter": 6.0,
+            "POMO": 7.0,
+            "NCS": 1.0,
+            "N2S": 2.0,
+            "OR-Tools": 5.0,
+            "LKH-3": 4.0
+          },
+          "uniform-050": {
+            "CAADRL": 3.0,
+            "Heter": 7.0,
+            "POMO": 5.0,
+            "NCS": 1.0,
+            "N2S": 2.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 4.0
+          },
+          "uniform-080": {
+            "CAADRL": 3.0,
+            "Heter": 7.0,
+            "POMO": 4.0,
+            "NCS": 1.0,
+            "N2S": 2.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 5.0
+          },
+          "uniform-120": {
+            "CAADRL": 3.0,
+            "Heter": 7.0,
+            "POMO": 4.0,
+            "NCS": 2.0,
+            "N2S": 1.0,
+            "OR-Tools": 6.0,
+            "LKH-3": 5.0
+          }
+        },
+        "average": {
+          "CAADRL": 3.0,
+          "Heter": 6.75,
+          "POMO": 5.0,
+          "NCS": 1.25,
+          "N2S": 1.75,
+          "OR-Tools": 5.75,
+          "LKH-3": 4.5
         }
       }
     }
@@ -5955,7 +5955,9 @@
     "batch_audit": 5643557,
     "singleton_cpu_array": 5642887,
     "singleton_audit": 5643411,
-    "prior_verified_results_sha256": "10025a0dc7f87775d541473e3bb24d27552b835d1fc349e80e6ac41c3c6eb7d0",
-    "singleton_summary_sha256": "92b78079902e6aae38d9b60d1ffc39df1ee56b4ccf1be02365cdbb2729cf9903"
+    "prior_verified_results_sha256": "6d682b49b703769a95d10aa10f3c28b39f22602a435348b80b251339b359737b",
+    "singleton_summary_sha256": "92b78079902e6aae38d9b60d1ffc39df1ee56b4ccf1be02365cdbb2729cf9903",
+    "native_search_array": 5648806,
+    "native_search_audit": 5648815
   }
 }
