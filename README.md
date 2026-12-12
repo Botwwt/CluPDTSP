@@ -4,7 +4,7 @@ Wentao Wang, Lifeng Han, and Guangyu Zou
 
 Code for **Cluster-Aware Attention-Based Deep Reinforcement Learning for Pickup and Delivery Problems**.
 
-[Preprint](https://arxiv.org/abs/2603.10053) · [Quickstart](#quickstart) · [Checkpoints](#checkpoints) · [Reproduction guide](docs/reproducibility.md) · [Benchmark results](#benchmarks) · [Citation](#citation)
+[Preprint](https://arxiv.org/abs/2603.10053) · [Quickstart](#quickstart) · [Checkpoints](#checkpoints) · [Reproduction guide](docs/reproducibility.md) · [Citation](#citation)
 
 CAADRL builds precedence-feasible tours one customer at a time. A spatial-affinity encoder combines global and cluster attention. A shared feasible frontier tells both decoder pointers which pickups and deliveries are available around each candidate. The policy is trained end to end with multi-start POMO.
 
@@ -49,24 +49,12 @@ python "$code/evaluate.py" evaluate eight-020 CAADRL runs/pretrained/data checkp
   --budgets 0 8 16
 ```
 
-## Benchmarks
-
-CAADRL-S12,800 mean tour length on 10,000 common instances per cohort. Sizes count customers and exclude the depot.
-
-| Distribution | PDP20 | PDP50 | PDP80 | PDP120 |
-| --- | ---: | ---: | ---: | ---: |
-| Cluster | 3.356 | 4.488 | 5.345 | 6.367 |
-| Uniform | 4.629 | 7.283 | 9.365 | 11.740 |
-
-The [revision snapshot](https://github.com/Botwwt/CluPDTSP/tree/revision-2026-12-12) contains the CAADRL weights and experiment code, including adapters for Heter-AM, POMO-PDP, NCS, N2S, OR-Tools, and LKH-3. The [reproduction guide](docs/reproducibility.md) documents the 200-epoch training schedule, inference budgets, and timing protocol.
-
 ## Repository layout
 
 | Path | Contents |
 | --- | --- |
 | [`experiments/eight_cluster/`](experiments/eight_cluster/) | Current policy, generators, baseline adapters, training, evaluation, and publication audit |
 | [`checkpoints/`](checkpoints/) | Eight CAADRL inference checkpoints and their model metadata |
-| [`results/revision-2026-12-12/`](results/revision-2026-12-12/) | Manuscript evaluation settings and matched-time allowances |
 | [`docs/reproducibility.md`](docs/reproducibility.md) | Commands, experiment layout, and source versions |
 
 ## Citation

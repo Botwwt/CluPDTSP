@@ -1,6 +1,6 @@
 # Reproduce the current CAADRL evaluation
 
-The source is in [`experiments/eight_cluster/`](../experiments/eight_cluster/), and the [revision records](../results/revision-2026-12-12/) give the settings and time allowances used in the paper. The [quickstart](../README.md#quickstart) exercises the same model, generator, and route checks on CPU.
+The source is in [`experiments/eight_cluster/`](../experiments/eight_cluster/). The [quickstart](../README.md#quickstart) exercises the same model, generator, and route checks on CPU.
 
 ## Environment and baseline sources
 
@@ -57,12 +57,46 @@ Generate 1,024 test instances per synthetic transfer group. For Li & Lim, give `
 
 ## Time matching and audit
 
-Use `evaluate.py profile` on the first 32 cases per main cohort to profile batch-one latency, batch-eight throughput, and GPU allocation. The main classical allowance is the per-case time of CAADRL-S12,800 in batches of eight on an A800. The transfer and Li & Lim allowances come from the RTX 4080 SUPER profiles. [The calibration file](../results/revision-2026-12-12/calibration.json) records the allowances and test-pool fingerprints.
+Use `evaluate.py profile` on the first 32 cases per main cohort to profile batch-one latency, batch-eight throughput, and GPU allocation. Compute the main classical allowance as the mean per-case time of CAADRL-S12,800 in batches of eight on an A800. For transfer and Li & Lim, use the median per-case time from batches of up to eight on an RTX 4080 SUPER and the corresponding frozen PDP120 checkpoint.
+
+The example writes one cohort's allowance and test-pool fingerprint to `runs/calibration.json`. Repeat it for each cohort, setting the checkpoint to the appropriate training group.
+
+```bash
+calibration=runs/calibration.json
+profile="runs/profile/$group/CAADRL-full-17/0.jsonl.gz"
+python "$code/evaluate.py" profile "$group" CAADRL "runs/data/$group" \
+  "checkpoints/$group" "$profile" --upstream upstream --start 0 --stop 32
+python - "$group" "runs/data/$group/manifest.json" "$profile" "$calibration" <<'PY'
+import gzip
+import json
+import sys
+from pathlib import Path
+from statistics import fmean, median
+
+group, manifest_path, profile_path, calibration_path = sys.argv[1:]
+manifest = json.loads(Path(manifest_path).read_text(encoding="utf-8"))
+with gzip.open(profile_path, "rt", encoding="utf-8") as stream:
+    per_case = [
+        row["seconds"] / row["batch_size"]
+        for row in map(json.loads, stream)
+        if row["budget"] == 12800 and row["batch_limit"] == 8
+    ]
+aggregate = median if group.startswith(("transfer-", "lilim-")) else fmean
+asset = "public.npz" if group.startswith("lilim-") else "test.npy"
+path = Path(calibration_path)
+entries = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+entries[group] = {
+    "classical_wall_seconds": aggregate(per_case),
+    "test_sha256": manifest["sha256"][asset],
+    "authorized_test_cases": manifest["examples"]["test"],
+}
+path.write_text(json.dumps(entries, indent=2) + "\n", encoding="utf-8")
+PY
+```
 
 `matched_time.py` runs the classical solvers on Linux, including initialization in the runtime. It verifies the best tour available within the allowance and retains the first solver-native feasible return for cases requiring extra time.
 
 ```bash
-calibration=results/revision-2026-12-12/calibration.json
 python "$code/matched_time.py" OR-Tools "$group" "runs/data/$group" "runs/classical-matched/$group/OR-Tools/0.jsonl.gz" "$calibration" --start 0 --stop 512 --workers 1
 python "$code/matched_time.py" LKH-3 "$group" "runs/data/$group" "runs/classical-matched/$group/LKH-3/0.jsonl.gz" "$calibration" --start 0 --stop 512 --workers 1 --binary /path/to/LKH
 ```
