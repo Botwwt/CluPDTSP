@@ -1,0 +1,31 @@
+{
+  "checkpoint": "final.pt",
+  "sha256": "bef652fd9bfdf0c289454f2818785dcade608ba46fde27e3f84c1c3f30303325",
+  "config": {
+    "method": "CAADRL",
+    "group": "eight-080",
+    "distribution": "mixed",
+    "size": 80,
+    "variant": "full",
+    "seed": 17,
+    "smoke": false,
+    "initialization": "random",
+    "examples": 409600,
+    "batch_size": 512,
+    "epoch_size": 512,
+    "microbatch": 32,
+    "epochs": 800,
+    "train_iterations": null,
+    "validation_iterations": null,
+    "starts": 40,
+    "validation_examples": 128,
+    "validation_interval": 4,
+    "upstream_commit": null,
+    "data_sha256": {
+      "test-truth.npy": "1dcbacd3692bd3b104d83f91e94b49560a6d9f6bde8dd51fa88fe306e791cd86",
+      "test.npy": "37aa047c3a3b861c8999a13033c708232befca3ed92daa4236046bedc2162a6f",
+      "train.npy": "3d4fcebba30ebc5021b79534c532308a2f830b8ec28db0f5be26fdf66b091dfd",
+      "validation.npy": "1d9edf4f5107b2aadae6281e861192f40383471269b46ae4ab27198905e3f5a0"
+    }
+  }
+}

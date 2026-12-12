@@ -97,7 +97,10 @@ class Timeline:
 def constructors(config, upstream, checkpoint, device):
     policy = make_constructor(config, upstream).to(device)
     state = torch.load(checkpoint, map_location=device, weights_only=True)
-    if state["config"] != config or state["history"][-1]["examples"] != config["examples"]:
+    completed_examples = state.get("completed_examples")
+    if completed_examples is None:
+        completed_examples = state["history"][-1]["examples"]
+    if state["config"] != config or completed_examples != config["examples"]:
         raise ValueError("Incomplete or mismatched constructor checkpoint")
     policy.load_state_dict(state["model"], strict=True)
     policy.eval()

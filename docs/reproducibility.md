@@ -1,6 +1,6 @@
 # Reproduce the current CAADRL evaluation
 
-The source is in [`experiments/eight_cluster/`](../experiments/eight_cluster/), and the [revision records](../results/revision-2026-12-12/) give the verified results and time allowances used in the paper. The [quickstart](../README.md#quickstart) exercises the same model, generator, and route checks on CPU.
+The source is in [`experiments/eight_cluster/`](../experiments/eight_cluster/), and the [revision records](../results/revision-2026-12-12/) give the settings and time allowances used in the paper. The [quickstart](../README.md#quickstart) exercises the same model, generator, and route checks on CPU.
 
 ## Environment and baseline sources
 
@@ -18,7 +18,7 @@ The fetch command checks out the pinned Heter-AM, POMO, NCS, and N2S revisions f
 
 `benchmark.py` writes coordinates and a SHA-256 manifest for each pool. Generate the main groups `eight-020`, `eight-050`, `eight-080`, `eight-120`, and their `uniform-` counterparts. Each has 409,600 ordered training instances, 128 validation instances, and 10,000 test instances. Each spatial group in the Cluster generator contains both pickups and deliveries.
 
-The reported fits use seed 17. CAADRL, Heter-AM, and POMO-PDP use 200 epochs of 2,048 instances, equivalent to 800 optimizer updates of 512 instances. NCS and N2S use the first 196,608 instances over 96 epochs, with 250 training search steps.
+The manuscript evaluates all five neural methods at 200 epochs of 2,048 instances, using seed 17. For CAADRL, Heter-AM, and POMO-PDP, this corresponds to 800 optimizer updates of 512 instances. NCS and N2S use 250 search steps during training.
 
 ```bash
 code=experiments/eight_cluster
@@ -28,11 +28,11 @@ python "$code/benchmark.py" "$group" "runs/data/$group"
 for method in CAADRL Heter POMO; do
   python "$code/train.py" "$method" "$group" 17 full "runs/data/$group" "runs/train/$group/$method-full-17" --upstream upstream
 done
-python "$code/train.py" NCS "$group" 17 full "runs/data/$group" "runs/train-96/$group/NCS-full-17" --upstream upstream --search-epochs 96 --ncs-device-path
-python "$code/train.py" N2S "$group" 17 full "runs/data/$group" "runs/train-96/$group/N2S-full-17" --upstream upstream --search-epochs 96
+python "$code/train.py" NCS "$group" 17 full "runs/data/$group" "runs/train/$group/NCS-full-17" --upstream upstream --search-epochs 200 --ncs-device-path
+python "$code/train.py" N2S "$group" 17 full "runs/data/$group" "runs/train/$group/N2S-full-17" --upstream upstream --search-epochs 200
 ```
 
-Each completed fit has a `done.json` with the configuration and checkpoint fingerprint.
+Each completed fit has a `done.json` with the configuration and checkpoint fingerprint. For CAADRL inference, you can also pass `checkpoints/<group>` in place of a training run. Run training in a separate output directory.
 
 ## Inference and ablations
 
@@ -40,7 +40,7 @@ Constructors report Greedy, S1,280, and S12,800. Each sampled budget retains the
 
 ```bash
 python "$code/evaluate.py" evaluate "$group" CAADRL "runs/data/$group" "runs/train/$group/CAADRL-full-17" "runs/evaluate/$group/CAADRL-full-17/0.jsonl.gz" --upstream upstream --start 0 --stop 512
-python "$code/evaluate.py" evaluate "$group" NCS "runs/data/$group" "runs/train-96/$group/NCS-full-17" "runs/evaluate-96/$group/NCS-full-17/0.jsonl.gz" --upstream upstream --start 0 --stop 512 --budgets 1000 2000 3000 --native-device-path
+python "$code/evaluate.py" evaluate "$group" NCS "runs/data/$group" "runs/train/$group/NCS-full-17" "runs/evaluate/$group/NCS-full-17/0.jsonl.gz" --upstream upstream --start 0 --stop 512 --budgets 1000 2000 3000 --native-device-path
 ```
 
 Repeat the ranges to cover each test pool. Write N2S results with the same search budgets and device path. For the component study, train `no-global`, `no-cluster`, `no-refresh`, and `static-mix` in each main group. Evaluate with `--budgets 0 1280 12800` under `runs/evaluate-ablation-s12800/<group>/<method>-<variant>-17/`. The Full row uses the main checkpoint.
@@ -53,7 +53,7 @@ Repeat the ranges to cover each test pool. Write N2S results with the same searc
 | Uniform | `transfer-1-100`, `transfer-1-200`, `transfer-1-300`, `transfer-1-500` | `uniform-120` |
 | Li & Lim | `lilim-100` and `lilim-200` | `eight-120` |
 
-Generate 1,024 test instances per synthetic transfer group. For Li & Lim, give `benchmark.py` the public [SINTEF archive](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) with `--archive`. Each neural method uses its own checkpoint from the indicated training group. The evaluator uses a common coordinate scale for neural inference and scores tours in the original units. Write constructor results under `evaluate-pdp120` for Cluster transfer, `evaluate-uniform-pdp120` for Uniform transfer, and `evaluate` for the public cohorts. Native improvements use `evaluate-96` in all three panels. For Li & Lim, run the native evaluator without `--native-device-path`.
+Generate 1,024 test instances per synthetic transfer group. For Li & Lim, give `benchmark.py` the public [SINTEF archive](https://www.sintef.no/projectweb/top/pdptw/li-lim-benchmark/) with `--archive`. Each neural method uses its own checkpoint from the indicated training group. The evaluator uses a common coordinate scale for neural inference and scores tours in the original units. Write all neural results under `evaluate-pdp120` for Cluster transfer, `evaluate-uniform-pdp120` for Uniform transfer, and `evaluate` for the public cohorts. For Li & Lim, run the native evaluator without `--native-device-path`.
 
 ## Time matching and audit
 
@@ -67,8 +67,8 @@ python "$code/matched_time.py" OR-Tools "$group" "runs/data/$group" "runs/classi
 python "$code/matched_time.py" LKH-3 "$group" "runs/data/$group" "runs/classical-matched/$group/LKH-3/0.jsonl.gz" "$calibration" --start 0 --stop 512 --workers 1 --binary /path/to/LKH
 ```
 
-Store constructor profiles under `profile`, neural improvement profiles under `profile-96`, and classical profiles under `profile-classical`. Profiles use `--start 0 --stop 32`. For NCS and N2S, pass `--budgets 1000 2000 3000` to the native profiling command. For classical profiles pass `--profile` with one worker. The publication audit checks route validity, pairing, checkpoint and test hashes, timing, and coverage.
+Store neural profiles under `profile` and classical profiles under `profile-classical`. Profiles use `--start 0 --stop 32`. For NCS and N2S, pass `--budgets 1000 2000 3000` to the native profiling command. For classical profiles pass `--profile` with one worker. The publication audit checks route validity, pairing, checkpoint and test hashes, timing, and coverage.
 
 ```bash
-python "$code/audit_publication.py" runs "$calibration" runs/audit --native-epochs 96 --native-budgets 1000 2000 3000 --sampling-ablation --profile-all-main
+python "$code/audit_publication.py" runs "$calibration" runs/audit --native-epochs 200 --native-budgets 1000 2000 3000 --sampling-ablation --profile-all-main
 ```
